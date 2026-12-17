@@ -1,0 +1,76 @@
+
+name: COXNEWS Global News
+
+on:
+  schedule:
+    - cron: "0 23 * * *"
+    - cron: "0 11 * * *"
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "실행할 작업"
+        required: true
+        default: "now"
+        type: choice
+        options:
+          - now
+          - morning
+          - evening
+          - poll
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coxnews-global-news
+  cancel-in-progress: false
+
+jobs:
+  run-news-bot:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Determine task
+        id: task
+        env:
+          INPUT_TASK: ${{ inputs.task }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$INPUT_TASK" ]; then
+            TASK="$INPUT_TASK"
+          elif [ "$SCHEDULE" = "0 23 * * *" ]; then
+            TASK="morning"
+          elif [ "$SCHEDULE" = "0 11 * * *" ]; then
+            TASK="evening"
+          else
+            TASK="poll"
+          fi
+          echo "task=$TASK" >> "$GITHUB_OUTPUT"
+
+      - name: Run COXNEWS Global News Bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python main.py "${{ steps.task.outputs.task }}"
+
+      - name: Save bot state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update news bot state"
+            git push
+          fi
