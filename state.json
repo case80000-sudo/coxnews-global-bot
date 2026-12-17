@@ -1,4 +1,65 @@
 {
-  "sent": {},
+  "sent": {
+    "9320e06b9b19d0ff696ae96c24a6024d28da441208c64002cf3b2074f07527ab": {
+      "sent_at": 1797493172.842717,
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California"
+    },
+    "210cef58d6b553de63c7eada9a902c4405cec0f7b08e59598fdcb0c098652099": {
+      "sent_at": 1797493172.8427198,
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools"
+    },
+    "a560ceb6ac63c25df944248bb874fca3830bd8b180be329ab6d5b061c240584a": {
+      "sent_at": 1797493172.8427205,
+      "title": "Apple announces $8.5 billion deal with Micron for memory"
+    },
+    "42fd01966ed53dd6f0e49db4a056826060a7457c9d23a03dfe9ab0186cb88840": {
+      "sent_at": 1797493172.842721,
+      "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test"
+    },
+    "c2b4a23540776c4389eb86faa44d8df6e84a05d21137b84f9184deba40c60519": {
+      "sent_at": 1797493172.8427217,
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
+    },
+    "5fa57e0215a5ba2c5bcd8f77eacf94442dea91c8b32dffd156f2e3f0520e60a8": {
+      "sent_at": 1797493174.5283387,
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks"
+    },
+    "45f16bc93b5dbe41441004edfb88b61743b8de9a61d68c1f41b80f393e0c5167": {
+      "sent_at": 1797493174.528345,
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact"
+    },
+    "fce018add9fc19c063c253ab14b6af53923eff00e0297792c3094514fae4252a": {
+      "sent_at": 1797493174.5283463,
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
+    },
+    "ece1f2f3a34a8db39cbff4c5d569a728890f8ba56c41048667cd45e8d1a431c1": {
+      "sent_at": 1797493174.5283475,
+      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan"
+    },
+    "5d6958c43d03c0f24ea8e296aa00092e2ad1de47a907ec0f5d5ef978251cef6c": {
+      "sent_at": 1797493174.5283482,
+      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California"
+    },
+    "a2c8691da5846ca8f193d88ce8f938d170dceb241d1c73fa6d1837852bb3d096": {
+      "sent_at": 1797493176.2521188,
+      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock"
+    },
+    "c4216e1eab126aa1a1101422e8c2978993e705983b2a4c0395af7b2b2b84fbc7": {
+      "sent_at": 1797493176.2521217,
+      "title": "Google launches Titanium, its first dedicated frontier cyber model"
+    },
+    "a22690b1e1fb83b03485eb2449d04f723e366d34d6f2e213cb1b6854988ea3f3": {
+      "sent_at": 1797493176.2521226,
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs"
+    },
+    "b6735b37ee230163dcf3730c0185a3141440f21bc2bb0a7585782b8b384de1af": {
+      "sent_at": 1797493176.2521236,
+      "title": "The unfolding Jensen Huang scandal: a timeline"
+    },
+    "fed20dc922361269a048aa69f46c3f1e2753985043a1908c069d8ef1d659eea0": {
+      "sent_at": 1797493176.252124,
+      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack"
+    }
+  },
   "telegram_offset": 0
 }
