@@ -1,0 +1,62 @@
+[
+  {
+    "name": "BBC News - World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "enabled": true
+  },
+  {
+    "name": "BBC News - Technology",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "enabled": true
+  },
+  {
+    "name": "AP News - Top Headlines",
+    "url": "https://apnews.com/hub/ap-top-news?output=rss",
+    "enabled": true
+  },
+  {
+    "name": "CNBC - Top News",
+    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "enabled": true
+  },
+  {
+    "name": "CNBC - Technology",
+    "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+    "enabled": true
+  },
+  {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "enabled": true
+  },
+  {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "enabled": true
+  },
+  {
+    "name": "Wired",
+    "url": "https://www.wired.com/feed/rss",
+    "enabled": true
+  },
+  {
+    "name": "The Register",
+    "url": "https://www.theregister.com/headlines.atom",
+    "enabled": true
+  },
+  {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/feed/",
+    "enabled": true
+  },
+  {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "enabled": true
+  },
+  {
+    "name": "Light Reading",
+    "url": "https://www.lightreading.com/rss.xml",
+    "enabled": true
+  }
+]
