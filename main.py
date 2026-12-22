@@ -212,6 +212,39 @@ def fetch_feed(source: dict) -> list[dict]:
     return items
 
 
+def enrich_summary(item: dict) -> dict:
+    """Fetch a short public page description only when the feed summary is thin."""
+    if len(item.get("summary", "")) >= 250:
+        return item
+    try:
+        response = requests.get(item["url"], headers=HEADERS, timeout=8)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        candidates = []
+        for selector in (
+            {"property": "og:description"},
+            {"name": "description"},
+            {"name": "twitter:description"},
+        ):
+            tag = soup.find("meta", attrs=selector)
+            if tag and tag.get("content"):
+                candidates.append(clean_html(tag["content"]))
+        article = soup.find("article") or soup
+        paragraphs = [
+            clean_html(p.get_text(" ", strip=True))
+            for p in article.find_all("p")
+        ]
+        paragraph_text = " ".join(p for p in paragraphs if len(p) > 45)
+        if paragraph_text:
+            candidates.append(paragraph_text[:1800])
+        best = max(candidates, key=len, default="")
+        if len(best) > len(item.get("summary", "")):
+            item["summary"] = best[:1800]
+    except Exception as exc:
+        print(f"[INFO] Article enrichment skipped: {item.get('source')}: {exc}")
+    return item
+
+
 def get_news() -> list[dict]:
     sources = load_json(SOURCES_FILE, [])
     all_items: list[dict] = []
@@ -240,7 +273,14 @@ def get_news() -> list[dict]:
         unique.append(item)
 
     unique.sort(key=lambda x: (x["score"], x["published"]), reverse=True)
-    return unique[:MAX_ITEMS]
+    selected = unique[:MAX_ITEMS]
+    # Enrich only the highest-ranked items with very short feed summaries.
+    enriched = 0
+    for item in selected:
+        if len(item.get("summary", "")) < 250 and enriched < 35:
+            enrich_summary(item)
+            enriched += 1
+    return selected
 
 
 def load_state() -> dict:
