@@ -60,8 +60,8 @@ KEYWORDS = {
 }
 
 CATEGORY_ORDER = list(KEYWORDS.keys())
-MAX_ITEMS = int(os.getenv("MAX_ITEMS", "15"))
-LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "30"))
+MAX_ITEMS = int(os.getenv("MAX_ITEMS", "80"))
+LOOKBACK_HOURS = int(os.getenv("LOOKBACK_HOURS", "15"))
 REQUEST_TIMEOUT = 20
 HEADERS = {"User-Agent": "COXNEWS-GlobalBot/1.0 (+https://github.com)"}
 
@@ -114,28 +114,34 @@ def canonical_url(url: str) -> str:
 
 def category_for(text: str) -> str:
     low = text.lower()
+    # Score every category rather than returning the first broad keyword match.
+    scores = {}
     for category, words in KEYWORDS.items():
-        if any(word in low for word in words):
-            return category
-    return "산업·재계"
-
+        scores[category] = sum(1 for word in words if word in low)
+    best = max(scores, key=scores.get)
+    return best if scores[best] else "산업·재계"
 
 def importance_for(text: str) -> int:
     low = text.lower()
     score = 0
-    high_signal = [
-        "breaking", "exclusive", "record", "billion", "million", "launch",
-        "acquire", "acquisition", "ban", "lawsuit", "breach", "outage",
-        "earnings", "regulator", "investigation", "deal", "resign"
-    ]
+    # Event-driven signals carry more weight than generic company mentions.
+    signals = {
+        "breaking": 4, "exclusive": 3, "acquisition": 3, "merger": 3,
+        "billion": 2, "million": 1, "record": 2, "launch": 1,
+        "lawsuit": 2, "regulator": 2, "investigation": 2, "ban": 2,
+        "data breach": 4, "cyberattack": 3, "outage": 3,
+        "earnings": 2, "investment": 2, "factory": 2, "chip": 1,
+        "semiconductor": 2, "artificial intelligence": 2, "ai model": 2,
+        "5g": 1, "6g": 2, "sanction": 2, "export control": 3
+    }
+    score += sum(weight for phrase, weight in signals.items() if phrase in low)
     priority_entities = [
         "nvidia", "samsung", "sk hynix", "apple", "microsoft", "google",
-        "openai", "meta", "amazon", "tesla", "tsmc", "intel"
+        "openai", "anthropic", "meta", "amazon", "tesla", "tsmc", "intel",
+        "micron", "qualcomm", "broadcom", "asml", "netflix"
     ]
-    score += sum(2 for word in high_signal if word in low)
-    score += sum(2 for word in priority_entities if word in low)
-    return min(score, 10)
-
+    score += sum(2 for entity in priority_entities if entity in low)
+    return min(score, 20)
 
 def translate_to_korean(text: str) -> str:
     """Best-effort translation using Google's public web translation endpoint.
@@ -174,12 +180,20 @@ def fetch_feed(source: dict) -> list[dict]:
         return []
 
     items = []
-    for entry in parsed.entries[:40]:
+    for entry in parsed.entries[:100]:
         title = clean_html(getattr(entry, "title", ""))
         link = getattr(entry, "link", "")
         if not title or not link:
             continue
         summary = clean_html(getattr(entry, "summary", "") or getattr(entry, "description", ""))
+        # Some feeds expose a richer content:encoded field than their short RSS summary.
+        content_blocks = getattr(entry, "content", []) or []
+        rich_content = " ".join(
+            clean_html(block.get("value", "")) for block in content_blocks
+            if isinstance(block, dict) and block.get("value")
+        )
+        if rich_content and len(rich_content) > len(summary):
+            summary = rich_content
         published = parse_date(entry)
         age_hours = (datetime.now(timezone.utc) - published).total_seconds() / 3600
         if age_hours > LOOKBACK_HOURS or age_hours < -2:
@@ -205,15 +219,24 @@ def get_news() -> list[dict]:
         if source.get("enabled", True):
             all_items.extend(fetch_feed(source))
 
-    # Deduplicate by normalized URL and near-identical title.
-    seen_urls, seen_titles = set(), set()
+    # Deduplicate URLs and highly similar headlines across different publishers.
+    seen_urls, seen_titles = set(), []
     unique = []
     for item in sorted(all_items, key=lambda x: (x["score"], x["published"]), reverse=True):
         title_key = re.sub(r"[^a-z0-9가-힣]", "", item["title"].lower())
-        if item["key"] in seen_urls or (title_key and title_key in seen_titles):
+        tokens = set(re.findall(r"[a-z0-9가-힣]{3,}", item["title"].lower()))
+        duplicate_title = False
+        for previous in seen_titles:
+            if not tokens or not previous:
+                continue
+            overlap = len(tokens & previous) / max(1, len(tokens | previous))
+            if overlap >= 0.78:
+                duplicate_title = True
+                break
+        if item["key"] in seen_urls or duplicate_title:
             continue
         seen_urls.add(item["key"])
-        seen_titles.add(title_key)
+        seen_titles.append(tokens)
         unique.append(item)
 
     unique.sort(key=lambda x: (x["score"], x["published"]), reverse=True)
@@ -269,7 +292,7 @@ def format_item(item: dict, index: int) -> str:
         f"<i>{source} · {published:%m-%d %H:%M} KST · 중요도 {importance}</i>",
     ]
     if summary_ko and summary_ko != title_ko:
-        lines.append(summary_ko[:1100])
+        lines.append(summary_ko[:650])
     lines.append(f'<a href="{url}">원문 기사 보기</a>')
     return "\n".join(lines)
 
@@ -298,8 +321,8 @@ def deliver_news(mode: str) -> int:
     )
 
     sent_count = 0
-    for start in range(0, len(fresh), 5):
-        batch = fresh[start:start + 5]
+    for start in range(0, len(fresh), 3):
+        batch = fresh[start:start + 3]
         body = "\n\n".join(format_item(item, start + i + 1) for i, item in enumerate(batch))
         # Telegram sendMessage limit is 4096 characters; batches are kept small.
         telegram_send(body[:3900])
