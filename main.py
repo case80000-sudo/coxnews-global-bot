@@ -174,7 +174,7 @@ def _translate_chunk(chunk: str) -> str:
 
 def translate_to_korean(text: str) -> str:
     """Translate to Korean; never silently pass failed English text through."""
-    text = re.sub(r"\\s+", " ", (text or "")).strip()
+    text = re.sub(r"\s+", " ", (text or "")).strip()
     if not text:
         return ""
 
@@ -198,9 +198,9 @@ def translate_to_korean(text: str) -> str:
         # If an English sentence came back unchanged, treat it as a translation
         # failure instead of presenting it as Korean news.
         has_hangul = bool(re.search(r"[가-힣]", translated))
-        has_english_words = bool(re.search(r"\\b[A-Za-z]{3,}\\b", text))
-        unchanged = re.sub(r"\\W", "", translated.lower()) == re.sub(
-            r"\\W", "", text.lower()
+        has_english_words = bool(re.search(r"\b[A-Za-z]{3,}\b", text))
+        unchanged = re.sub(r"\W", "", translated.lower()) == re.sub(
+            r"\W", "", text.lower()
         )
         if has_english_words and not has_hangul and unchanged:
             raise RuntimeError("translation response appears untranslated")
