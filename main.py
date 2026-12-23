@@ -143,27 +143,71 @@ def importance_for(text: str) -> int:
     score += sum(2 for entity in priority_entities if entity in low)
     return min(score, 20)
 
+def _translate_chunk(chunk: str) -> str:
+    """Translate one text chunk with retries and a secondary Google host."""
+    last_error = None
+    for host in ("translate.googleapis.com", "translate.google.com"):
+        for attempt in range(3):
+            try:
+                response = requests.get(
+                    f"https://{host}/translate_a/single",
+                    params={
+                        "client": "gtx", "sl": "auto", "tl": "ko",
+                        "dt": "t", "q": chunk,
+                    },
+                    headers={**HEADERS, "Accept-Language": "ko,en;q=0.8"},
+                    timeout=REQUEST_TIMEOUT,
+                )
+                response.raise_for_status()
+                data = response.json()
+                translated = "".join(
+                    part[0] for part in data[0] if part and part[0]
+                ).strip()
+                if translated:
+                    return translated
+                last_error = "empty translation response"
+            except Exception as exc:
+                last_error = str(exc)
+            time.sleep(0.6 * (attempt + 1))
+    raise RuntimeError(f"Google translation failed: {last_error}")
+
+
 def translate_to_korean(text: str) -> str:
-    """Best-effort translation using Google's public web translation endpoint.
-    This is not an official API and may be rate-limited or changed.
-    Original text is retained if translation fails.
-    """
-    text = (text or "").strip()
+    """Translate to Korean; never silently pass failed English text through."""
+    text = re.sub(r"\\s+", " ", (text or "")).strip()
     if not text:
         return ""
+
+    # Split long summaries into safe chunks without cutting words where possible.
+    chunks = []
+    remaining = text
+    while len(remaining) > 3000:
+        cut = remaining.rfind(" ", 0, 3000)
+        if cut < 1500:
+            cut = 3000
+        chunks.append(remaining[:cut])
+        remaining = remaining[cut:].lstrip()
+    if remaining:
+        chunks.append(remaining)
+
     try:
-        response = requests.get(
-            "https://translate.googleapis.com/translate_a/single",
-            params={"client": "gtx", "sl": "auto", "tl": "ko", "dt": "t", "q": text[:4500]},
-            headers=HEADERS,
-            timeout=REQUEST_TIMEOUT,
+        translated = " ".join(_translate_chunk(chunk) for chunk in chunks).strip()
+        if not translated:
+            raise RuntimeError("empty translated text")
+
+        # If an English sentence came back unchanged, treat it as a translation
+        # failure instead of presenting it as Korean news.
+        has_hangul = bool(re.search(r"[가-힣]", translated))
+        has_english_words = bool(re.search(r"\\b[A-Za-z]{3,}\\b", text))
+        unchanged = re.sub(r"\\W", "", translated.lower()) == re.sub(
+            r"\\W", "", text.lower()
         )
-        response.raise_for_status()
-        data = response.json()
-        translated = "".join(part[0] for part in data[0] if part and part[0])
-        return translated.strip() or text
-    except Exception:
-        return text
+        if has_english_words and not has_hangul and unchanged:
+            raise RuntimeError("translation response appears untranslated")
+        return translated
+    except Exception as exc:
+        print(f"[WARN] Korean translation failed: {exc}")
+        return "한국어 번역을 불러오지 못했습니다. 원문 링크를 확인해 주세요."
 
 
 def fetch_feed(source: dict) -> list[dict]:
@@ -324,7 +368,39 @@ def format_item(item: dict, index: int) -> str:
     title_ko = html.escape(title_ko)
     summary_ko = html.escape(summary_ko)
     category = html.escape(item["category"])
-    source = html.escape(item["source"])
+    source_labels = {
+        "BBC News - World": "BBC 월드",
+        "BBC News - Technology": "BBC 테크놀로지",
+        "AP News - Top Headlines": "AP 통신",
+        "CNBC - Top News": "CNBC 주요 뉴스",
+        "CNBC - Technology": "CNBC 테크놀로지",
+        "TechCrunch": "테크크런치",
+        "The Verge": "더버지",
+        "Wired": "와이어드",
+        "The Register": "더레지스터",
+        "BleepingComputer": "블리핑컴퓨터",
+        "MIT Technology Review": "MIT 테크놀로지 리뷰",
+        "Light Reading": "라이트리딩",
+        "The Guardian - World": "가디언 월드",
+        "The Guardian - Technology": "가디언 테크놀로지",
+        "The New York Times - World": "뉴욕타임스 월드",
+        "The New York Times - Technology": "뉴욕타임스 테크놀로지",
+        "The New York Times - Business": "뉴욕타임스 비즈니스",
+        "Al Jazeera - All News": "알자지라",
+        "Deutsche Welle - Top Stories": "도이체벨레",
+        "France 24 - International": "프랑스24",
+        "Ars Technica": "아스 테크니카",
+        "Engadget": "엔가젯",
+        "ZDNET": "ZDNET",
+        "CNBC - Business": "CNBC 비즈니스",
+        "CNBC - Finance": "CNBC 금융",
+        "Google - The Keyword": "구글 공식 블로그",
+        "Microsoft - Official Blog": "마이크로소프트 공식 블로그",
+        "NVIDIA - Official Blog": "엔비디아 공식 블로그",
+        "Samsung Newsroom": "삼성전자 뉴스룸",
+        "SK hynix Newsroom": "SK하이닉스 뉴스룸",
+    }
+    source = html.escape(source_labels.get(item["source"], item["source"]))
     url = html.escape(item["url"], quote=True)
     importance = "상" if item["score"] >= 4 else ("중" if item["score"] >= 1 else "일반")
     lines = [
