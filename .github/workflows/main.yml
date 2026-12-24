@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  models: read
 
 concurrency:
   group: coxnews-global-news
@@ -61,6 +62,7 @@ jobs:
 
       - name: Run COXNEWS Global News Bot
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python main.py "${{ steps.task.outputs.task }}"
