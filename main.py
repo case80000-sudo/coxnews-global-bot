@@ -412,6 +412,21 @@ def format_item(item: dict, index: int) -> str:
     summary_ko = html.escape(summary_ko)
     category = html.escape(item["category"])
     source_labels = {
+        "AppleInsider": "애플인사이더",
+        "Axios": "악시오스",
+        "BetaNews": "베타뉴스",
+        "Bloomberg Technology": "블룸버그 테크놀로지",
+        "CIO": "CIO",
+        "GSMArena": "GSM아레나",
+        "Tom's Hardware": "톰스 하드웨어",
+        "PCWorld": "PC월드",
+        "PhoneArena": "폰아레나",
+        "Techreport": "테크리포트",
+        "TechSpot": "테크스팟",
+        "The Information": "디인포메이션",
+        "TweakTown": "트윅타운",
+        "Reuters Technology": "로이터 테크놀로지",
+        "Madshrimps": "매드쉬림프스",
         "BBC News - World": "BBC 월드",
         "BBC News - Technology": "BBC 테크놀로지",
         "AP News - Top Headlines": "AP 통신",
