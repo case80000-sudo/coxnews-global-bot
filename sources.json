@@ -148,5 +148,80 @@
     "name": "SK hynix Newsroom",
     "url": "https://news.skhynix.com/feed/",
     "enabled": true
+  },
+  {
+    "name": "AppleInsider",
+    "url": "https://appleinsider.com/rss/news/",
+    "enabled": true
+  },
+  {
+    "name": "Axios",
+    "url": "https://www.axios.com/feeds/feed.rss",
+    "enabled": true
+  },
+  {
+    "name": "BetaNews",
+    "url": "https://betanews.com/feed/",
+    "enabled": true
+  },
+  {
+    "name": "Bloomberg Technology",
+    "url": "https://feeds.bloomberg.com/technology/news.rss",
+    "enabled": true
+  },
+  {
+    "name": "CIO",
+    "url": "https://www.cio.com/feed/",
+    "enabled": true
+  },
+  {
+    "name": "GSMArena",
+    "url": "https://www.gsmarena.com/rss-news-reviews.php3",
+    "enabled": true
+  },
+  {
+    "name": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/feeds.xml",
+    "enabled": true
+  },
+  {
+    "name": "PCWorld",
+    "url": "https://www.pcworld.com/feed",
+    "enabled": true
+  },
+  {
+    "name": "PhoneArena",
+    "url": "https://www.phonearena.com/feed/news",
+    "enabled": true
+  },
+  {
+    "name": "Techreport",
+    "url": "https://techreport.com/feed/",
+    "enabled": true
+  },
+  {
+    "name": "TechSpot",
+    "url": "https://www.techspot.com/backend.xml",
+    "enabled": true
+  },
+  {
+    "name": "The Information",
+    "url": "https://news.google.com/rss/search?q=site%3Atheinformation.com%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+    "enabled": true
+  },
+  {
+    "name": "TweakTown",
+    "url": "https://www.tweaktown.com/feeds/news-mf.xml",
+    "enabled": true
+  },
+  {
+    "name": "Reuters Technology",
+    "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Ftechnology%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+    "enabled": true
+  },
+  {
+    "name": "Madshrimps",
+    "url": "https://feeds.feedburner.com/madshrimps",
+    "enabled": true
   }
 ]
