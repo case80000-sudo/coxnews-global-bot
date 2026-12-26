@@ -207,7 +207,7 @@ def translate_to_korean(text: str) -> str:
         return translated
     except Exception as exc:
         print(f"[WARN] Korean translation failed: {exc}")
-        return "한국어 번역을 불러오지 못했습니다. 원문 링크를 확인해 주세요."
+        return ""
 
 
 def ai_translate_batch(items: list[dict]) -> None:
@@ -254,7 +254,7 @@ def ai_translate_batch(items: list[dict]) -> None:
                 items[i]["title_ko"] = title.strip()[:250]
                 items[i]["summary_ko"] = summary.strip()
     except Exception as exc:
-        print(f"[WARN] AI translation unavailable; using Google fallback ({type(exc).__name__})")
+        print(f"[WARN] AI editing unavailable; using Google fallback ({type(exc).__name__})")
 
 
 def fetch_feed(source: dict) -> list[dict]:
@@ -421,6 +421,10 @@ def format_item(item: dict, index: int) -> str:
     )
     title_ko = item.get("title_ko") or translate_to_korean(item["title"])
     summary_ko = item.get("summary_ko") or concise_fallback(translate_to_korean(item.get("summary", "")[:900]))
+    if not title_ko or not re.search(r"[가-힣]", title_ko):
+        return ""
+    if item.get("summary") and not summary_ko:
+        return ""
     title_ko = html.escape(title_ko)
     summary_ko = html.escape(summary_ko)
     category = html.escape(item["category"])
@@ -513,15 +517,26 @@ def deliver_news(mode: str) -> int:
         time.sleep(2)
 
     sent_count = 0
-    for start in range(0, len(fresh), 3):
-        batch = fresh[start:start + 3]
-        body = "\n\n".join(format_item(item, start + i + 1) for i, item in enumerate(batch))
-        # Telegram sendMessage limit is 4096 characters; batches are kept small.
-        telegram_send(body[:3900])
-        for item in batch:
-            state["sent"][item["key"]] = {"sent_at": time.time(), "title": item["title"]}
+    batch = []
+    for item in fresh:
+        rendered = format_item(item, sent_count + len(batch) + 1)
+        if not rendered:
+            print(f"[WARN] Skipped untranslated item: {item['source']} | {item['title']}")
+            continue
+        batch.append((item, rendered))
+        if len(batch) < 3:
+            continue
+        telegram_send("\\n\\n".join(text for _, text in batch))
+        for sent_item, _ in batch:
+            state["sent"][sent_item["key"]] = {"sent_at": time.time(), "title": sent_item["title"]}
             sent_count += 1
+        batch = []
         time.sleep(0.4)
+    if batch:
+        telegram_send("\\n\\n".join(text for _, text in batch))
+        for sent_item, _ in batch:
+            state["sent"][sent_item["key"]] = {"sent_at": time.time(), "title": sent_item["title"]}
+            sent_count += 1
 
     save_json(STATE_FILE, state)
     return sent_count
