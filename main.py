@@ -526,14 +526,14 @@ def deliver_news(mode: str) -> int:
         batch.append((item, rendered))
         if len(batch) < 3:
             continue
-        telegram_send("\\n\\n".join(text for _, text in batch))
+        telegram_send("\n\n".join(text for _, text in batch))
         for sent_item, _ in batch:
             state["sent"][sent_item["key"]] = {"sent_at": time.time(), "title": sent_item["title"]}
             sent_count += 1
         batch = []
         time.sleep(0.4)
     if batch:
-        telegram_send("\\n\\n".join(text for _, text in batch))
+        telegram_send("\n\n".join(text for _, text in batch))
         for sent_item, _ in batch:
             state["sent"][sent_item["key"]] = {"sent_at": time.time(), "title": sent_item["title"]}
             sent_count += 1
