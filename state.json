@@ -4043,6 +4043,266 @@
     "0272261179bc27a50321415f0f3334b04237232f8487452441ef1da89018cad9": {
       "sent_at": 1798458108.8901677,
       "title": "Your Apple AirPods can warn you when you leave them behind – here's how"
+    },
+    "4f76f38850470df38aa23442041be62d8331937585fa87db479c3498dff99739": {
+      "sent_at": 1798500744.24376,
+      "title": "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors"
+    },
+    "329a7e8f92cf985eeac6a46cb6d5f839a014ffeb94919e33b7607bb401148fb4": {
+      "sent_at": 1798500744.243763,
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI"
+    },
+    "3cba429d2aadf0ac75d27b6b71d625fb21b79fa268ce1d5e0dcfbe98f27ed4ef": {
+      "sent_at": 1798500744.2437642,
+      "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate"
+    },
+    "4d256b7cd8f5aae4d99b8c956ddfc37d605b82cb34d13b5b39de7f4df740e05b": {
+      "sent_at": 1798500752.5394008,
+      "title": "Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30%"
+    },
+    "24def95671c1a59b581b5f1a3c74c8b8357e2cbdb2ba513f2e4d8626c9660cd5": {
+      "sent_at": 1798500752.5394037,
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements"
+    },
+    "33a75f06166cb2afc59a6a8645b7e52bce504a40ab04b6816aabb29896befb39": {
+      "sent_at": 1798500752.5394049,
+      "title": "Cybersecurity had a terrible 2026. Buckle up for 2027"
+    },
+    "749d1821f4ea65514fc68ef5161588f3f92a69bc5e24df7b1b51840bc23c0e3b": {
+      "sent_at": 1798500758.9816296,
+      "title": "12 times attackers exploited critical AI-discovered bugs in 2026"
+    },
+    "e38bd93494147eac66c25775661763705069925208593b3883e13b79174e6ef2": {
+      "sent_at": 1798500758.981633,
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target"
+    },
+    "a284c9a1860749e694d4360290023f06d9a8cf01c2fc2302dc389a5fb3d7cc79": {
+      "sent_at": 1798500758.9816344,
+      "title": "The best PC games of 2026 (that don’t need a graphics card)"
+    },
+    "e10e6f4360c00d4ffedb8cea067f3b758e0fa6a3e43dbb9f63fd5b1ef24f1dc0": {
+      "sent_at": 1798500765.7464774,
+      "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says"
+    },
+    "4f1aef74b07c6bb7a0320d234fa41bbb80be18ae14ba4431e65ba4ab4d56141d": {
+      "sent_at": 1798500765.7464805,
+      "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway"
+    },
+    "ea0fd7d06cd0e123196e4676c82eb3f2a1fc4fd143f93335ae5be0acffa27821": {
+      "sent_at": 1798500765.746482,
+      "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain"
+    },
+    "8c3fbc304d9849f9c356a212a468cea0018bc1861db2ddc05bf0d204282bea45": {
+      "sent_at": 1798500772.9227679,
+      "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears"
+    },
+    "10dd9ea711c5af64c2ab961f1522ee49b1f9e6a3f8365b425aabff97366ab52c": {
+      "sent_at": 1798500772.9227705,
+      "title": "I turned a Kindle into a weather display with AI, and learned 6 hard lessons along the way"
+    },
+    "081a97b2909b126a2a160cd60915f5addb75783d8b5214cb4a33164debeec508": {
+      "sent_at": 1798500772.9227715,
+      "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety"
+    },
+    "0f4cfdbe161125f0fafb2d89619b4c3357bb6203cba30887054b88a2cea884a0": {
+      "sent_at": 1798500778.4080806,
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year"
+    },
+    "f1fcd3db51385846c0890ddd37df1b368c85eaf674bd798190f2daec02107a67": {
+      "sent_at": 1798500778.4080834,
+      "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'"
+    },
+    "d17de365533d5f7588fe6cb5a6927c1742d247fadc952e4e0c5dc83a0f40732d": {
+      "sent_at": 1798500778.4080846,
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV"
+    },
+    "cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383": {
+      "sent_at": 1798500784.551784,
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+    },
+    "4ba14a7e6a3f967c07f04539af78617992e130d36e076f0a694a639a32fb4294": {
+      "sent_at": 1798500784.5517864,
+      "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing"
+    },
+    "7bc1bf104309cce4b93759cbabaec679f549b53dd87584355f7033bf59fd066d": {
+      "sent_at": 1798500784.5517879,
+      "title": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027"
+    },
+    "43d4f94dbd0e32ecb557d30bef491a3b54a5bc4c4276805c92ce7f265366dff7": {
+      "sent_at": 1798500789.9146976,
+      "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles"
+    },
+    "7c7974119e5c7ea5555b8931f01fc034a83697d9ef0e843aa4558fd998960cd8": {
+      "sent_at": 1798500789.9147007,
+      "title": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027"
+    },
+    "f7f96585cbc3293ecd43e04a598fa5d7ed7ab2ad45459d2270033f7b55f591a3": {
+      "sent_at": 1798500789.9147022,
+      "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage"
+    },
+    "ab1af6ff4e26b57e36951ba7ed02656a8902f05d465d294716e2077d753c8ccb": {
+      "sent_at": 1798500795.6781301,
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’"
+    },
+    "c5b4fb10fdeec4f7c11c62ffa6a9db818669e3f861c1b935d47f051e9a0d614e": {
+      "sent_at": 1798500795.678133,
+      "title": "Megaspeed now faces criminal charges in Singapore"
+    },
+    "e815a67644e6702ca755c7fe9948dc7125dce88ac4ac7430c674fe992b16c3d5": {
+      "sent_at": 1798500795.6781342,
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts"
+    },
+    "d4272dc551ebccbead8f178b202c89783375bfe9dbfbd32c70d380f77ef87b89": {
+      "sent_at": 1798500803.353207,
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack"
+    },
+    "b4f409c25c8b4339af415a946017511cc3234c8c0c95e519d8f2bbafed764c8d": {
+      "sent_at": 1798500803.3532102,
+      "title": "Trump cites Cuba's weapons development in defending U.S. strikes"
+    },
+    "a5fdb5143534eef2ca052122a110b97a79f1ad494e1e5b226de42032d82b9a69": {
+      "sent_at": 1798500803.3532112,
+      "title": "Potential Apple RAM supplier in China removed from US ban list"
+    },
+    "280d6db6e86b177cee97b7c963aa4db841f274aa9bda7636f86a2b2e0ef8dda2": {
+      "sent_at": 1798500810.1653433,
+      "title": "Viral video shows police officer striking and tasing man inside Apple Store"
+    },
+    "410a1e8d0d02fb86337e954cf6ccf5cafbfd2d49cddcdb3d092e30d2f3aa7786": {
+      "sent_at": 1798500810.1653466,
+      "title": "Exclusive: Hate crimes jump in multiple categories in 2026"
+    },
+    "db240950cba4b08410872b7e2c06fa6e4847580258be1fab9d192a5a104d80d4": {
+      "sent_at": 1798500810.1653485,
+      "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713"
+    },
+    "a357d33196b81183c676c99729a41d8102fc0921bc50bc07cff4fa42cfe72493": {
+      "sent_at": 1798500818.3951554,
+      "title": "The Pixel Tag is almost the best Android tracker around"
+    },
+    "e5ab1b481c7352a3c591980ac975b49b5db3e6ab4ec8dbc327656492b75b46e9": {
+      "sent_at": 1798500818.3951583,
+      "title": "Anthropic under fire for hoovering up metadata on Claude users"
+    },
+    "719a724605ad0271d3c9cb729543234460452a149757787b62720411f4524639": {
+      "sent_at": 1798500818.3951597,
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains"
+    },
+    "20ef8f16fc8bf7619158c741c1ca74e752ee8c32fb1f322f40f9ec015c85f2a1": {
+      "sent_at": 1798500825.3975887,
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+    },
+    "d28663e3c0620f6ffa931a376a084eb3ba53f15f33eb61418b11a75d138a7e7c": {
+      "sent_at": 1798500825.3975918,
+      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains"
+    },
+    "64f0840a4ec7599dd8c41a0d0d3cf9a92666b9fdba9a9d5b7583fb53028492ef": {
+      "sent_at": 1798500825.3975933,
+      "title": "Redmi starts teasing the A8 Pro 5G, here's when it will launch"
+    },
+    "c748fa214ab632629bee273e1843837d78246201ce4df67fd8446b0d271d81c0": {
+      "sent_at": 1798500832.5225801,
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case"
+    },
+    "520a84025ebce6d570ca3200c94660b451d791bff79b09ef872fefca4725c9ef": {
+      "sent_at": 1798500832.5225828,
+      "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law"
+    },
+    "1d9dd85714d10c9c8ea7ae607f395f7648878923353e6fc32bf1e1123976d9b1": {
+      "sent_at": 1798500832.5225844,
+      "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana"
+    },
+    "e75069a90c0cde5552d355bbef06524fbc1ca7a9595a62d9f4778cd3c6bcd08c": {
+      "sent_at": 1798500838.0123534,
+      "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing"
+    },
+    "26bdf62190383578ccedae71d2420330146eac08d9f90c2908eef805762ebb22": {
+      "sent_at": 1798500838.0123563,
+      "title": "Mistral AI discloses breach, asks users to rotate credentials"
+    },
+    "eeaab541937ca7103885028568e2d649842a08891a9318e78f04929f2740c79d": {
+      "sent_at": 1798500838.0123572,
+      "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"
+    },
+    "24bd40e31b350c2f41a3a265b7d5f82f58669e8310c80f3a3f3320f4acd3fda2": {
+      "sent_at": 1798500844.6671398,
+      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo"
+    },
+    "cea45aba05aee63296552cd10dc707c56e96222967edc36092801bb035846dc0": {
+      "sent_at": 1798500844.6671429,
+      "title": "Trades That Defined 2026"
+    },
+    "4633a6860aaa73a13e0dd8d729c2b5a043721ca4eff2985e9f2fe944a279ddba": {
+      "sent_at": 1798500844.6671443,
+      "title": "Trump says he will let export control bill become law without his signature"
+    },
+    "532af0c02f7846bafeedf311109102dd93902a761639e73a2c09d9a9a8181062": {
+      "sent_at": 1798500851.0161886,
+      "title": "iPhone Duo 2 using iPhone 18 Pro cameras more certain, claims leaker"
+    },
+    "f959ab8b3683d70709fd96e03b071b3284519dc1d4c3a0adb52aa066557c004a": {
+      "sent_at": 1798500851.0161917,
+      "title": "Sony quietly updates PlayStation privacy policy to allow personal data use in AI training"
+    },
+    "33670397e7455c2ad4b15522f94a0a8d23044ebf9b99d731441857ee75d0fbb7": {
+      "sent_at": 1798500851.0161924,
+      "title": "SK Hynix beats Samsung to HBM4E mass production with shorter eight-layer stacks"
+    },
+    "1090d8e54a8f0475c7b8f711d9e9eb55289f53fe6a67f1ab2f6d7311caa27d5b": {
+      "sent_at": 1798500858.3756297,
+      "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?"
+    },
+    "7baa2738d71be3d4d1378dbc782aed93af8e048d4fea65a28acb8bc82eeac66c": {
+      "sent_at": 1798500858.3756323,
+      "title": "TV Technica: Our picks for best 2026 shows"
+    },
+    "18adaa5616cfa8a40b9225596736b277a910ff16b97f3fb9031dc742c0e62107": {
+      "sent_at": 1798500858.375634,
+      "title": "Blackboard confirms security breach behind global LMS outage"
+    },
+    "a877e3b0c39af474b256cf11c7b29e52cead5e59a5082b2d45a4741995f9d13d": {
+      "sent_at": 1798500864.4000082,
+      "title": "Xerox stock is soaring, apparently because paper can't be hacked"
+    },
+    "6bcf876435b0b92e04a8ae9a4716d31cc70657f4226f23c8c9a3650aabcf5fe7": {
+      "sent_at": 1798500864.4000113,
+      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service"
+    },
+    "d5a8d655929bac185efd300a0e1df5ae86b8f94f491b4ddf00113a50d599994a": {
+      "sent_at": 1798500864.400012,
+      "title": "New Ikea controller, Hue skylight is coming, and best devices of 2026 on Smart Home Insider"
+    },
+    "1eff4dafa6309018323e62b7415db9d03c1552fed82c37e1714846f2f085751b": {
+      "sent_at": 1798500871.3400576,
+      "title": "No, Israel isn’t getting ready to ban Christianity"
+    },
+    "67360f9d790911b3f68d04616b1a6e9f3f9264ae10b037e151bcea5d44c21162": {
+      "sent_at": 1798500871.3400605,
+      "title": "Cooler Master MWE Gold 1000 V4 power supply review: Platinum certified, accurately priced"
+    },
+    "ea103fa8699eb38de72cc6c2f162bce909d8930dc40535cc4266313b3f598695": {
+      "sent_at": 1798500871.3400614,
+      "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash"
+    },
+    "c91102e41866fcee7d59e8802d633c7a7c592f34c820a6e7315eecc9e86f7dc6": {
+      "sent_at": 1798500878.2126288,
+      "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares"
+    },
+    "7aed6edbc3e1c582eec9d3d6ff2d751a5aab7cfcc7d7319a315cf6e82c9c11b9": {
+      "sent_at": 1798500878.2126322,
+      "title": "US launches long-threatened attack on Cuban military targets"
+    },
+    "adb380d4bc29165d8ff94384159f6a07fc2c93f2a7ca4976b207b1e392afb7d9": {
+      "sent_at": 1798500878.2126336,
+      "title": "Rosstat delays key economic data publication again after October cyberattack - Reuters"
+    },
+    "2a955322f23357f30c42225383d1e89997891b947b11c23c7f20959f90d9043b": {
+      "sent_at": 1798500883.9086106,
+      "title": "Electrolux Cyberattack May Have Exposed Australian Customer Data"
+    },
+    "a5597d1d57501c37397e96767968252106f3b4f97f2fc13f0289e34a421e479b": {
+      "sent_at": 1798500883.9086137,
+      "title": "Academic publishing giant Springer Nature hit by cyberattack"
     }
   },
   "telegram_offset": 285742577
