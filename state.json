@@ -4611,6 +4611,266 @@
     "eb22668aec3ae8d544924ad6cc44bde28fba0e6224c30547220fd66975003755": {
       "sent_at": 1798544493.204304,
       "title": "Bombs and severed ties: What's next after US strikes on Cuba?"
+    },
+    "16f0ccd89a860831bac038d824333cb8eb4dc03736762f112916360aee811ddd": {
+      "sent_at": 1798586861.4171395,
+      "title": "The 12 IT outages that defined 2026"
+    },
+    "af20a34bb0d7ae9b76cf486067aaef6194fb164c59c737d6804cba80d5b2e348": {
+      "sent_at": 1798586861.4171429,
+      "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers"
+    },
+    "d91fa9c971e37ff0d12cdafc628bd2a92b0fd3e45c3f5eadf1a3a1a5bce1a4d9": {
+      "sent_at": 1798586861.417144,
+      "title": "Valve escaped Windows. Now Steam is breaking free from the PC itself"
+    },
+    "013145d78a107ca55d4c105794da3cc5c739746b401f90724a661027a8629ceb": {
+      "sent_at": 1798586866.0261312,
+      "title": "PC gaming’s next golden age might run on your old PC"
+    },
+    "378059d5a45f8d70492fe9ab1a23c8f1f868736ea1fb1fc4d947d53b58996d7c": {
+      "sent_at": 1798586866.026135,
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI"
+    },
+    "952703a66568a058b12801b4702ba8314f1cda570f58e22235b672cb5181a5a8": {
+      "sent_at": 1798586866.0261369,
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks"
+    },
+    "bd67f24fda0718c274494ef0101dc1d9f31f774c56d4fbac4ed114eabfc7cbe9": {
+      "sent_at": 1798586870.6272545,
+      "title": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits"
+    },
+    "01a75b27e347596744e4ed4e7f8b3f879caa6c6b703867fd962af078a24d0d91": {
+      "sent_at": 1798586870.6272576,
+      "title": "Premium Build: Atlas’ Eyrie – building a boutique home server with consumer components"
+    },
+    "403870212f3c798094aa32df5d5d7dbb604d4d28119a410f3320a83541170a33": {
+      "sent_at": 1798586870.6272585,
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price"
+    },
+    "7b18eebb91074d0870fc96ed7c18f4f436d620e8a41980197cec226c522e7a87": {
+      "sent_at": 1798586874.3281264,
+      "title": "Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea"
+    },
+    "f6f85c35d8b09c59f7e26b46d1d7572e37f9614df982daf5cb69c0270526278c": {
+      "sent_at": 1798586874.3281295,
+      "title": "Google System Breached by Hacker Who Stole AI Model Code"
+    },
+    "1ccced966473de1ce1089a0b3dde937d9cce7284572270b7cf90673d45741726": {
+      "sent_at": 1798586874.328131,
+      "title": "Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises"
+    },
+    "745928c57b9ed067c4d795f180b9504e5d5301fc752f2ce11c386a0747ae87c7": {
+      "sent_at": 1798586879.2106698,
+      "title": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000"
+    },
+    "2741dae9d6c854d031fc81589ef7f4f9b6cd9ec1516a7d0ac7e0d57e00bc8436": {
+      "sent_at": 1798586879.2106736,
+      "title": "Google Gemini models stolen in major AI code breach"
+    },
+    "219119774dbd0d55f0f1d1d0afda5248e40d6c76b54abbea31e25408831d359d": {
+      "sent_at": 1798586879.2106755,
+      "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing"
+    },
+    "a5373f407438b2b73cc1c8e01623ad28e8e288a24e039342ce5c534270a73b87": {
+      "sent_at": 1798586883.4277084,
+      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff"
+    },
+    "4d4e6ea634ae09ef5e27c7a3c6782f581a52e301409482c81bddedbb40b20ccd": {
+      "sent_at": 1798586883.4277115,
+      "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash"
+    },
+    "c8d7887c6eb48cd466b7a7699817187cb5d5e307f7c8a1e59a4e0b7e4cb9dbeb": {
+      "sent_at": 1798586883.4277127,
+      "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU"
+    },
+    "dffa9c39fa66eab0fb02481e588dc3f6c752c5581c45d31d08867999c414b2a0": {
+      "sent_at": 1798586887.3889487,
+      "title": "Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers"
+    },
+    "75bda9382798173937fe31875c201656c560b6cf0296ba1168bf491e694d87b9": {
+      "sent_at": 1798586887.3889518,
+      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters"
+    },
+    "d8a0a43fb87bd3a692ae7443ee2fb0aa6e46910c8104f535c48bf70678bd66b9": {
+      "sent_at": 1798586887.3889527,
+      "title": "Cyber Risks Weigh on Bank Stocks for 2027"
+    },
+    "b90e212675a7f9659b6ff33fe361ba1d87103ff6a85fc8cbae5f4cfebb587446": {
+      "sent_at": 1798586894.32855,
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+    },
+    "2d2458ce7f233c0c4800814b0ac4a1a4353d8327711aef4e639f66437f799299": {
+      "sent_at": 1798586894.328554,
+      "title": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon"
+    },
+    "907e192288e309964d9efce02ef67f41ab01932d0b1e8fe8ba39390f1b71e996": {
+      "sent_at": 1798586894.3285553,
+      "title": "20 free Windows apps that fix the most annoying parts of your PC"
+    },
+    "872234a012fd8bf5d7a68ddf184ad6a47dbf18803a7ddefbb876a1058d988fb7": {
+      "sent_at": 1798586897.928721,
+      "title": "Google confirms Gemini 4 AI model code stolen in cyberattack"
+    },
+    "1ce7594f0e885c54caeb14717dca9fda8d01a0a747a85b2bb80cc278b3c1e0b7": {
+      "sent_at": 1798586897.9287248,
+      "title": "China plans to ban Bitcoin mining hardware production, sales, and storage"
+    },
+    "bc20690fc987c0b0a3f966e59a72484a8dcbee4f99e77a11abb0a5b683714daf": {
+      "sent_at": 1798586897.9287257,
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant"
+    },
+    "1b541ee49c9594c2a85f775d77fa4a2bbfce9c9f88ac0690ec5c0628f6692d50": {
+      "sent_at": 1798586905.2940683,
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
+    },
+    "b035efee3b5efc622250cb7fb748a30d3f507fe95cb3d28e4338b6b7070e00d6": {
+      "sent_at": 1798586905.294072,
+      "title": "LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade"
+    },
+    "99715ac2b19f3ea98ea2207f0d9fa423f0d1ccd5a1999043a4da1e8bc88571b6": {
+      "sent_at": 1798586905.2940733,
+      "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns"
+    },
+    "3e20fff755a3f56903023adf298832c2bc2705e966aca4d7afbff638cee45322": {
+      "sent_at": 1798586911.398893,
+      "title": "vivo Y32 5G with an 8,000mAh battery arrives in India"
+    },
+    "ca97f8c7b44e2c57df23f0b641a621ce7fa902be66a4fe010ca43923d77207d3": {
+      "sent_at": 1798586911.3988972,
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism"
+    },
+    "b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c": {
+      "sent_at": 1798586911.3988984,
+      "title": "Claude’s office suite is a logical step toward workplace slopification"
+    },
+    "7014e8781674dd4198c4254f1075eb7ab59c712fb6ed6bdb385aeee98fd17483": {
+      "sent_at": 1798586916.028631,
+      "title": "More than 18,000 cases of children attacking parents recorded by police in England last year"
+    },
+    "fb4b4f212ff67da7f6ae3fa4e2061db20848713d2da3b0e504c5900c645531b8": {
+      "sent_at": 1798586916.0286345,
+      "title": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers"
+    },
+    "219ac42a94c6f51fcf86b7484ea0491fb7d36b3aaa3c963c3d134295e06a3479": {
+      "sent_at": 1798586916.028636,
+      "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers"
+    },
+    "7d688840f7032848b188cb3fa8fc279701349ab306da6d6b020cb768f86fd46f": {
+      "sent_at": 1798586925.96447,
+      "title": "Streaming is turning ad-free TV into a luxury"
+    },
+    "e2e32999e9c2aaafa68f2c83fc2dadd05c52540b0118e2e5fb859db5d0664be1": {
+      "sent_at": 1798586925.9644735,
+      "title": "Apple reportedly approves use of Samsung's next-gen M17 OLED display for iPhone 20 Pro"
+    },
+    "87469aebba577cb64617dace045135ff8c559e1b325f83f1affd8cef0a6f92e1": {
+      "sent_at": 1798586925.9644752,
+      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge"
+    },
+    "cae8f4dfc100e91206da6226c665869c965da7d2b15d133b3e0776cb835b9b19": {
+      "sent_at": 1798586931.1083555,
+      "title": "From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026"
+    },
+    "1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098": {
+      "sent_at": 1798586931.108359,
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+    },
+    "fc9215cba004f0596dfae7ebfd787fec2ffab8eaf08d604f30ac78dd4b0ea8db": {
+      "sent_at": 1798586931.1083603,
+      "title": "Samsung Galaxy Fit4 official-looking renders leak in all three colors"
+    },
+    "3e3d268b51fdac5f038ee530c43c76c6a453ff745abfb57f58b7c4fc7bf98470": {
+      "sent_at": 1798586935.4549465,
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+    },
+    "1124412d0c578ad54a30ad2e80f50d198220fe0934d4096d8464effe85392067": {
+      "sent_at": 1798586935.4549506,
+      "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information"
+    },
+    "5922047fb16f0e8a8af3e455cf1462df3c07f7527f408cbfa2dfec256e3b7649": {
+      "sent_at": 1798586935.4549522,
+      "title": "Samsung OLED screen destined for iPhone 20 gets Apple approval"
+    },
+    "9958bb0b99133a65883b6dab37f50b74e5b6f00da11ac5b2f08a692ec138343c": {
+      "sent_at": 1798586942.170411,
+      "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes"
+    },
+    "01bd3659a993d79ba427c033b8a62cd26e978b3cad9b16e8204fb100e02d0b07": {
+      "sent_at": 1798586942.1704144,
+      "title": "AI agents are now calling customer support for you, and support staff are winging it"
+    },
+    "4da39a45e09ffeebace932888700a166ed4c502e6bba87cda3fe6b05c9a58ee8": {
+      "sent_at": 1798586942.1704156,
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety"
+    },
+    "3910e8e752376366342fffd160e897042d49e26c19ad5b2ad95c8ee65a06e5f6": {
+      "sent_at": 1798586946.288796,
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models"
+    },
+    "682dccf3113150eda30c0d3a9a82b0ed8e1d7172a49af64be9d7c2650c286c15": {
+      "sent_at": 1798586946.2888002,
+      "title": "Samsung Galaxy S27 Ultra trade records point to Sony for its 5x zoom camera"
+    },
+    "65ef6a432b8974de896de218925dcd1d75bf14e3f955e099e0f3035145e6a04d": {
+      "sent_at": 1798586946.2888014,
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack"
+    },
+    "ad74baffcf97d967d9f88f7e932fe5536e6fbdf405666b26bdbac623ea17fd04": {
+      "sent_at": 1798586950.9604638,
+      "title": "Google says a hacker stole code from two of its Gemini AI models"
+    },
+    "7eaafaee1baa4bb3652ad00d811ead037c3111bb8071a9f295d3944fb58bb4b8": {
+      "sent_at": 1798586950.9604673,
+      "title": "LG Display becomes last-minute addition to iPhone Air 2 screen supply chain"
+    },
+    "ccfb65bdcaea471a422f3ab7ab9fc55f57d55dee4929dbcb9a0f258e13d9932b": {
+      "sent_at": 1798586950.9604685,
+      "title": "Anthropic’s Loss Could Be OpenAI’s Win - The Information"
+    },
+    "f46fc6e941a6fbf0a5c49313685e0cb381cbfe938e4c81ee1de5132be758d289": {
+      "sent_at": 1798586956.5667727,
+      "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning"
+    },
+    "c35d7a6d434acf59a03a85a67f3caff2e41a1d3ad4d9bd72e898570c3322e869": {
+      "sent_at": 1798586956.5667758,
+      "title": "Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game"
+    },
+    "410813efb31a7a331ce8237fdf7f20e76086e51841e92e9fceda077f858209b5": {
+      "sent_at": 1798586956.5667768,
+      "title": "PlayStation has been training AI on your personal data for months"
+    },
+    "04f115ff508daed24c116080692941efebe27a2c0a94fd98340d9ff8b64b0423": {
+      "sent_at": 1798586961.738436,
+      "title": "Film Technica: Our top picks for the best films of 2026"
+    },
+    "9437ebe6e67baff98d6ae408a030f67d95b4f1ee7ac5918f1c1044df365e8495": {
+      "sent_at": 1798586961.7384393,
+      "title": "White House: US prepared to \"destroy\" space threats"
+    },
+    "2052a17bee855a4a90777c33ed5f25c9aa8e1ca5072b1c1cd2c3b87679f5ef32": {
+      "sent_at": 1798586961.738441,
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west"
+    },
+    "007497cb2e4d32d1aa83728c1484045b4ff13ac79807a1484e7129800b8baafa": {
+      "sent_at": 1798586965.2823079,
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather"
+    },
+    "f76914b580038f39d46cffadbe7a0e4f69aec4e546f58cc868d8450e22016474": {
+      "sent_at": 1798586965.282312,
+      "title": "Trump plans to ban money transfers from the US to Somalia"
+    },
+    "aeaac7e095ce693937c140e58bd32b682bed2245ea938762f87d67853c1ec134": {
+      "sent_at": 1798586965.282314,
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans"
+    },
+    "283736e0f71844007c68c633955bd5a67f001aad8ca4e6128f33b7de8b283076": {
+      "sent_at": 1798586970.283291,
+      "title": "Another leak says the iPhone 18e could gain Camera Control"
+    },
+    "51f8a04a37e8add9fd3fff955f74deb3986a355aa60ea79ec113b6959154268d": {
+      "sent_at": 1798586970.2832947,
+      "title": "Slovak government office hit by cyberattack, basic services unaffected - Reuters"
     }
   },
   "telegram_offset": 285742577
