@@ -1,45 +1,5 @@
 {
   "sent": {
-    "e62a07fa3c0a074aabfda84b13f179b20050433097229c0af2674dc2762e904d": {
-      "sent_at": 1797549940.6928513,
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
-    },
-    "08de6e3de077c3cfd0aed73308a5d232f96fb6d678038fca5bf2d5c6b44cb50f": {
-      "sent_at": 1797549940.6928535,
-      "title": "Rocket Lab wraps Iridium deal"
-    },
-    "c82b33bd18ebd7afb386ea729f08bedd7dd876c239c0bd55ae300d4f7662dae9": {
-      "sent_at": 1797549940.692855,
-      "title": "TikTok fined $2 bilion in Europe over addictive design"
-    },
-    "453de800612e66d7f9376a3a720959ffe1dde9f3119e04e80786604d8f94da27": {
-      "sent_at": 1797549940.6928556,
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design"
-    },
-    "e7d8d41eb991f705449c6fafd3026c6a20521218904b85d42ef8ee65e0ffdb9a": {
-      "sent_at": 1797549940.6928568,
-      "title": "Marvell can avoid doomsday in 5G after Nokia, Samsung setbacks"
-    },
-    "ddd84a515280649b2e06aed690d80ecc9649ebad0a9dfc64341b05b953391184": {
-      "sent_at": 1797549943.5658305,
-      "title": "Netflix will stream the World Cup in 2030 and 2034"
-    },
-    "7229c1f3964c7c45827c5b387703be3e48952b2bbd278d7c12161321a13836d2": {
-      "sent_at": 1797549943.5658352,
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
-    },
-    "c5a093e7cb1bfb6e197db0557db342ac08231036877e82d85810e44e960569ca": {
-      "sent_at": 1797549943.565837,
-      "title": "Lovable now lets you vibe-code native iOS and Android apps"
-    },
-    "dc9ca9e2892dbc61e61ddb722913e645f78460fbd90948937d83d9a05db22a63": {
-      "sent_at": 1797549943.5658376,
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch"
-    },
-    "5ec085498076502e8abd2737790546d6c14da9635b2f831d7c9b58b1dfede89a": {
-      "sent_at": 1797549943.565838,
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
-    },
     "0c2f70b222ec04093604d89add95b19430327d5ce30dce996cbc35ffdf307f43": {
       "sent_at": 1797593310.8861399,
       "title": "The shocking methane math of the data center boom"
@@ -5647,6 +5607,278 @@
     "52dd906608e52b58f537353bb94ce867734b3145bfb4550a92a9bc998b07fe1a": {
       "sent_at": 1798717126.4979272,
       "title": "Snapchat's $350 million settlement brings teen time limits and nighttime restrictions"
+    },
+    "d936415e81c75db6e04045b34aefea29b9abb0cbaa0f43bbc0e668ebcdbdb369": {
+      "sent_at": 1798759690.1828907,
+      "title": "The best PC hardware and software of 2026/2027"
+    },
+    "76441954f37fba8a1925f054a8ab7681f423d5e638ca0c57119b43652ffea302": {
+      "sent_at": 1798759690.1828935,
+      "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing"
+    },
+    "8392bffc163d15b0cd706adef57f460976f4c2a8d7d292ad568c9844fe4c09ff": {
+      "sent_at": 1798759690.182895,
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China"
+    },
+    "33a9693ffae3ab7202d7466c0f65d74ed780fa2aa1b1abc39674c1a48cdfe1e4": {
+      "sent_at": 1798759693.8183746,
+      "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme"
+    },
+    "b0af072389648cdc251070facd42f5de5d97746a4429484dcd851ed3e3c181cb": {
+      "sent_at": 1798759693.8183775,
+      "title": "In 2026, AI saved us time we didn’t get to keep"
+    },
+    "f643cae9172f4f7b851ca05f804f008259d3cdd0bf8cb5b1a2d2396e2d35666f": {
+      "sent_at": 1798759693.8183787,
+      "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon"
+    },
+    "fffb79f897bae375a4e116a52fcb6ea8b8fc6efca2496fe0fafba0bac53d286c": {
+      "sent_at": 1798759697.7169623,
+      "title": "Tesla Heads for Yearly Decline; Micron Falls Again | Stock Movers"
+    },
+    "20adde333ee426b79e8ce482b1b849512489d33c5551ea9432378739bbb870d1": {
+      "sent_at": 1798759697.7169654,
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27"
+    },
+    "1d44e7424a490a4f9bbd3513c3118c8df35ae87557a33d36699f71edf407652f": {
+      "sent_at": 1798759697.7169662,
+      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies"
+    },
+    "fab69d9991716393ca076ad1f0daa233942e0c125b8059e8efbed13049c8135d": {
+      "sent_at": 1798759702.5911264,
+      "title": "Virginia is the 5th state this month to declare a cyber emergency"
+    },
+    "8d0d536c2ab0161a58287d87bfc6d980ac1fd8513ceee41caf7d3a9ba5ab7639": {
+      "sent_at": 1798759702.5911298,
+      "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool"
+    },
+    "7f7c380507228356a180e074f9fc96d6fdaae2637421333b98c1f11c3bad19ef": {
+      "sent_at": 1798759702.591131,
+      "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794"
+    },
+    "543b938e5a4318a0f9602ec92beeaff76a8de096bc5f8355d771259f53caa617": {
+      "sent_at": 1798759706.36813,
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+    },
+    "a21a390254bae0cf349635cf347d472117454d0837af5cb3d028de49031d250b": {
+      "sent_at": 1798759706.3681328,
+      "title": "Silver smuggling seizures surge 7X in Hong Kong"
+    },
+    "e0d8de49105ac245079311447dc5b93cc0afae724beba9f3544d800c1a15bb2a": {
+      "sent_at": 1798759706.3681343,
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027"
+    },
+    "2a0a85a8530537c8636fe65c3f4fd2cf2b260fdf04c36f3283bbc48692e35c80": {
+      "sent_at": 1798759712.0634816,
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead"
+    },
+    "f7df64f6b7a18aee50275577626447c33dccd2c0b6c55d845be0a78d9946d8f9": {
+      "sent_at": 1798759712.0634847,
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio"
+    },
+    "bb1429515c277ff4fa3eaa52d814ec210faa4f2be394fcfa23b0d7e92c0fbb87": {
+      "sent_at": 1798759712.0634856,
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation"
+    },
+    "6ee9cae2f27ef401ccb6392b3549bffbe41b9942ae8fd4a2aa888578a986e116": {
+      "sent_at": 1798759715.3038454,
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks"
+    },
+    "2573162cceec1ed6653e9eb93f0031f54fc28478ba81ed8a92b406c2345fdd21": {
+      "sent_at": 1798759715.3038485,
+      "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea"
+    },
+    "1d2f7f1267390e4ccf7c655a9caae3231fb9a6af961873755deb1ced1706948b": {
+      "sent_at": 1798759715.3038492,
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates"
+    },
+    "99215305c48a4421e8ec012f014023140d5236b531fc53439f3fd5f7c8f85c47": {
+      "sent_at": 1798759718.3523653,
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops"
+    },
+    "d78c5a434df9cf98c7a7cf66617bef54250fe140bda57774868808460110f373": {
+      "sent_at": 1798759718.3523688,
+      "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance"
+    },
+    "b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817": {
+      "sent_at": 1798759718.3523703,
+      "title": "What made California storms bad enough to postpone the Rose Parade"
+    },
+    "36e94a319323d7e183cb758b431eca4e65a8ef92f800442606f36ac787d186cd": {
+      "sent_at": 1798759724.4268985,
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect"
+    },
+    "e34217e0f6b308a0cd991299538b0ecfc21799c918de9e578ca05b342bcafe0a": {
+      "sent_at": 1798759724.4269018,
+      "title": "Congress to grill Musk, Altman, Zuckerberg, and other tech CEOs over AI safety"
+    },
+    "7b2f26d3ed0ef70dc71f164149ea4ec4df3cf06aff26fd0df0881156ac8d4fcf": {
+      "sent_at": 1798759724.4269032,
+      "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera"
+    },
+    "12597b8d18623ff60495a103dd7f6e2b028dacc58a1289b72c667d2c3957fa3d": {
+      "sent_at": 1798759728.3641398,
+      "title": "China Telecom claims to have trained a competitive 285B AI model on 8,192 Huawei chips instead of NVIDIA GPUs"
+    },
+    "93fdb66a605121b31e533abf032531bee745ba89e380c268564af3c71395ba75": {
+      "sent_at": 1798759728.3641431,
+      "title": "Trump signs law extending search for answers in hundreds of civil rights cold cases"
+    },
+    "34c9f6034f0eee03a4c5290ed3f3ab536aa7455888c069367cb403a7fd6131f3": {
+      "sent_at": 1798759728.364144,
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+    },
+    "8721f2731ced96edb2424f6e198120d89ddc623480cd22712c406b044c885d11": {
+      "sent_at": 1798759730.9019635,
+      "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks - The Information"
+    },
+    "e09478e946cd47c2d29ac92272fefd8420f5550e69235cd47ee6caaadb1d182a": {
+      "sent_at": 1798759730.9019666,
+      "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims"
+    },
+    "12909d20e172f3441852863237850e0f1706f4c2b583b6540434bec77737ca2b": {
+      "sent_at": 1798759730.9019675,
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests"
+    },
+    "30ee4e6b545b5828d2673ca8507fa5904cc4c4d7849f78ac5a4f3a2575e2cce3": {
+      "sent_at": 1798759735.078889,
+      "title": "Judge denies Google, Meta, and TikTok request to block California's addictive social media law for kids"
+    },
+    "53fb9191f5acc1177c6b6079c86b1ee7d7e084cb5f03626f95222c33ac78c16c": {
+      "sent_at": 1798759735.078892,
+      "title": "Gary Gensler on IPO Market Outlook for 2027"
+    },
+    "80907243dc23f0125ab2c4846e853f2412037da3e9f1cd999dbd43a809ad3315": {
+      "sent_at": 1798759735.0788937,
+      "title": "Used DDR4 memory prices plunge over 60% in China for some modules as demand weakens"
+    },
+    "f725300bf846dcd72565b6ef1be0641ba9e36988041ca6efb21b94aa14f5c537": {
+      "sent_at": 1798759738.9067667,
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
+    },
+    "618540b21fc58be432faf6e29d290c036e4c763d6b3247366f537f551cffd7f5": {
+      "sent_at": 1798759738.9067702,
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere"
+    },
+    "ea993f6d569636c897da46433840add3c5149f42976dd85270b14646465033e9": {
+      "sent_at": 1798759738.9067712,
+      "title": "AI turned an iPhone into a record player using just its camera"
+    },
+    "4ef9e68093809d9d20d29c6ec775c234672f2627e7d917e03692c5599d63248e": {
+      "sent_at": 1798759743.7582014,
+      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware"
+    },
+    "b168e69245adfff70ea660ee439d1937597825e2d41474dde3dcd3850190dfd2": {
+      "sent_at": 1798759743.7582047,
+      "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank"
+    },
+    "455e24fd3bfab85a4d7353af0525ec1d3391ccd96943996eb83eb69d1d4a31c5": {
+      "sent_at": 1798759743.7582054,
+      "title": "First Claude Desktop data stealer deletion opened the door for a second"
+    },
+    "05e9d416359e561c0c3310faafed2e576e15f42a79a4caeaa496ec4cb5c1bd92": {
+      "sent_at": 1798759748.0938442,
+      "title": "Innocn GA27S1Q review: A cheap OLED monitor that isn’t cheap enough"
+    },
+    "37f7134257a029b7c1b5e17fca0f1f7ec0dd2f95247a55c62629c71106dd3c41": {
+      "sent_at": 1798759748.09385,
+      "title": "The internet was the doorway, AI is a velvet rope"
+    },
+    "b37092479573d1fe28cd1d637b677b2c4dd9990968ff894ae2658b161449639c": {
+      "sent_at": 1798759748.0938516,
+      "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027"
+    },
+    "4b4aabca1a71a8aa1253bf03470b17eac2ce822be9efb521ae6bb4f3ce8fafa8": {
+      "sent_at": 1798759752.334634,
+      "title": "Zoho confirms data breach after hackers compromise employee accounts"
+    },
+    "63f092ec6cdcd981f9badd4b84e420145bc92108092dead1724d391a1322ec1a": {
+      "sent_at": 1798759752.3346367,
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain"
+    },
+    "be499be7730597c0d3461cf473fa821cb609b492b548bb2995ce77853e66d4ef": {
+      "sent_at": 1798759752.3346376,
+      "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler"
+    },
+    "f16215f14f131130e05685b24ada5d887721d4232db83b86605a57588da13d65": {
+      "sent_at": 1798759756.2328029,
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread"
+    },
+    "f1ae40b8f953705dd003e95f19dd7923a3d6189b43100148be6ebc69bfb1417e": {
+      "sent_at": 1798759756.232806,
+      "title": "2026’s biggest power play"
+    },
+    "c2dab25a1911f3993b70c0b7fd10d2fcb8741a75d9e1fad47110d53fff6ad9a3": {
+      "sent_at": 1798759756.2328072,
+      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids"
+    },
+    "dfc8886c0a07b38686e836ab992d8a6fa9fbe4a5e7fc77f94ebd8d1831166408": {
+      "sent_at": 1798759759.249144,
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends"
+    },
+    "480f5d524a6708b7c2d27c6bf5f181b0e8ef290e1ef6924350c4fe16edeab2cf": {
+      "sent_at": 1798759759.2491474,
+      "title": "Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI - The Information"
+    },
+    "455aa10eb07661dc20d9523cdeac3c7d927870471c287fbbaed69a9dc8fe49cc": {
+      "sent_at": 1798759759.2491481,
+      "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks"
+    },
+    "0798e0933a2d5401c5fbc7e41552eb0d6669def0d32864071b9c34ac85635e81": {
+      "sent_at": 1798759763.204466,
+      "title": "Galaxy Z Fold9 S Pen return gets backed by a second report"
+    },
+    "d126647b22890edea85ca8aad064911fd19e80c015f664af82c7680967a4d650": {
+      "sent_at": 1798759763.2044692,
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?"
+    },
+    "eab1c8b6db11d81a9179ae4ab630e7ed5a6dc1fa2b0a0896f76f109752aff14e": {
+      "sent_at": 1798759763.20447,
+      "title": "France takes down ID and passport website as a precaution after hacks"
+    },
+    "dc8d8428e8c06a855c0f8f8af338aabe26bb728bfe92336c81c5e8afd6dba637": {
+      "sent_at": 1798759766.8687096,
+      "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data - The Information"
+    },
+    "fad5bdda2cf4b0d53c5934f893af98651ab3e78d0bd6f7af44a2c88635e26fc1": {
+      "sent_at": 1798759766.8687124,
+      "title": "From the capture of Maduro to French students protests: The events that defined 2026"
+    },
+    "fcd0b234c471d2bd0c6e4073fb464a171a7ffda27ae0a8a70fc4403a26fd698b": {
+      "sent_at": 1798759766.8687134,
+      "title": "32 years of folds later, this iPhone Duo is still going strong"
+    },
+    "d14d85a7072c77d5473761fdda9db0eb88691042fa0cf7998d0e8a150ad3b0ce": {
+      "sent_at": 1798759772.4473953,
+      "title": "Save $1,000 on Apple's M5 Max MacBook Pro today only"
+    },
+    "359a369640f6d9d564f2fb8fd8b0eb9fb3e8799ef848ec355330b1446d75c5f1": {
+      "sent_at": 1798759772.447399,
+      "title": "Google picked the wrong year to try premium laptops again"
+    },
+    "4eee45d2a63cab39c8622507acde357f67557aaf09a72818146742358e5c3e09": {
+      "sent_at": 1798759772.4473996,
+      "title": "Nvidia built the neoclouds, and now it may rent the hardware to them instead"
+    },
+    "e1dde2b0ecbd379d461b00debc8376ca79dfe40fce61ab8ed91a830f65437a03": {
+      "sent_at": 1798759777.58441,
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?"
+    },
+    "97900fb20e1d459b7abfea522d21573e580e82151b9885d5af17245f7308d003": {
+      "sent_at": 1798759777.5844128,
+      "title": "Trump revives a Red Scare law that sought to outlaw an American political party"
+    },
+    "2ba80d1b72a212d3b4c8893580b05878dc7637439a6f8c07a0a6820572ec9776": {
+      "sent_at": 1798759777.5844142,
+      "title": "Trump names Lee Zeldin as new UN ambassador"
+    },
+    "2643f2df9b36d880fdc4830c86d917b13514d956dd9dde003f4ed3ee96148dbd": {
+      "sent_at": 1798759780.6756098,
+      "title": "Happy New Year from all of us here at AppleInsider"
+    },
+    "24a5af370e917374709fc07d2453fe5185dc31c3c23266aeae698dab0a58d01c": {
+      "sent_at": 1798759780.6756122,
+      "title": "Trump says US working to get stranded Americans out of Cuba"
     }
   },
   "telegram_offset": 285742578
