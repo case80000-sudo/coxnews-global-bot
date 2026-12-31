@@ -1,17 +1,5 @@
 {
   "sent": {
-    "3f9d241190cd30a6460955834f23552881243485c0f3d43e64d2b3b81efa5080": {
-      "sent_at": 1797506804.9402242,
-      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds"
-    },
-    "ae97619c6bf33d6c89e426348ce931261e2ac23d58edc6870db7227cf87aaffd": {
-      "sent_at": 1797506804.9402268,
-      "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments"
-    },
-    "06893af94e23d98d2c4d17a5511aadcb18ff01a21f3738152b0eec9e65a15301": {
-      "sent_at": 1797506804.9402275,
-      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China"
-    },
     "e62a07fa3c0a074aabfda84b13f179b20050433097229c0af2674dc2762e904d": {
       "sent_at": 1797549940.6928513,
       "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel"
@@ -5563,6 +5551,102 @@
     "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24": {
       "sent_at": 1798709412.7138252,
       "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught"
+    },
+    "61cfb4ef97c5f47c0c2b0ba375506621278988ababfd723edaf71c535944a8d6": {
+      "sent_at": 1798717084.9756305,
+      "title": "Microsoft Windows woefully behind the times at keeping time"
+    },
+    "9376d577707125ff09436d582f07b165399f1db519da24b7e24a02671e98f2b7": {
+      "sent_at": 1798717084.9756343,
+      "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals through controller ports at 15,700 checks per second"
+    },
+    "bc1b1483da11c0ebf2732c437fe4065a93d6e16751147c04ab1d0cd847a5160e": {
+      "sent_at": 1798717084.9756362,
+      "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links"
+    },
+    "c0d890fa32564856a3c2ab1738f6c576ed137b5dc88b012def90100049569889": {
+      "sent_at": 1798717091.9301817,
+      "title": "America's historic homicide decline could change the fortunes of a generation"
+    },
+    "999a5ae8cd2a3c7d57cd9d86c474ac0bc12c6e436eb142191b0d40439f470b36": {
+      "sent_at": 1798717091.9301858,
+      "title": "AI's road to new medical cures"
+    },
+    "dbc0676a80c0c005eb237d8cafd7af8209e8a12f3475e6d2605527025d2c1d27": {
+      "sent_at": 1798717091.9301865,
+      "title": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk"
+    },
+    "3987ad9ea930287cbc30d0171779ab4517d60f66eb4729fff0c8fd0f45a93c6c": {
+      "sent_at": 1798717098.3037615,
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes"
+    },
+    "07872a07d6f06783bff522bb51c709a7fa7cb5838213a70f425122bf93fc076e": {
+      "sent_at": 1798717098.3037648,
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike"
+    },
+    "34209cf38568389eb7ca7a36ed96017af70881d0a04d2c35e86a43a37d6ecd9c": {
+      "sent_at": 1798717098.3037655,
+      "title": "vivo T6 Lite’s launch date and key specs revealed"
+    },
+    "4db83e3c3b95b54fe945a67e6c3da4c955ab66efecfb68d92b8f6862b55577a4": {
+      "sent_at": 1798717105.5067372,
+      "title": "Germany's Bundeswehr races to rearm — but at what cost?"
+    },
+    "4586bbef2bbfa92b024ea23dca84c7a07d426b78bc023e72335b2b223215a065": {
+      "sent_at": 1798717105.5067406,
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
+    },
+    "9ca7a9bbf7a624b1ff33f81ac2a53fa19809c319265852b1028720d8c70c3438": {
+      "sent_at": 1798717105.5067418,
+      "title": "How Copenhagen charts a path forward for clean shipping"
+    },
+    "09a5265e514e781d52e53736cdeddbf40f7d1b1e7d504e7f3eb890979db2aa46": {
+      "sent_at": 1798717110.4945025,
+      "title": "Ban on Czech beer? Government looks to restrict alcohol sales"
+    },
+    "9bf64388b2fab51bd89b726acbc203069aff39cee4af68a3c08217bcc3ecbac4": {
+      "sent_at": 1798717110.4945056,
+      "title": "The bottom line on what ‘business benefit’ really means"
+    },
+    "fab074a3c57043efd218dc8f003dbbc7820d8cf2a0f66c97909703146d9f78e5": {
+      "sent_at": 1798717110.4945068,
+      "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career"
+    },
+    "bc03cd6e57af9d08649241436284dfb2ad5b1c96a0699bcc0c76deefd5eb5777": {
+      "sent_at": 1798717115.1076207,
+      "title": "Germany news: Revelers and police prep for NYE celebrations"
+    },
+    "cb2a6a9cba5817976e765cdd326aaf67baebb4df3ab61ac750bdd03039c5caf2": {
+      "sent_at": 1798717115.1076233,
+      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks"
+    },
+    "ed1a58385c207408a0568417bcad1bbb5f89e07b39d11fbd7ac571dac471a0f8": {
+      "sent_at": 1798717115.1076243,
+      "title": "Get Claude, ChatGPT, and more for life for $64.97"
+    },
+    "b10f74ff365666209a21814313ef197c1a7ba4410d6d16810d152e70e9d48db7": {
+      "sent_at": 1798717121.5435514,
+      "title": "Huawei nova 17 SE to pack a 12,100 mAh battery, design revealed"
+    },
+    "7c71cb463b16ddc303c94e997ca10004b615453159e007e419a5a25121f4acda": {
+      "sent_at": 1798717121.543555,
+      "title": "Trump meets with national security team to weigh fresh strikes on Iran"
+    },
+    "f8368ff87774fc7dc34586019909a7dccf7333cd0226bae046d23fd1adf8fd79": {
+      "sent_at": 1798717121.5435567,
+      "title": "Chinese optical equipment maker Laser X seeks $307 million in Shanghai IPO - Reuters"
+    },
+    "2585d960b38c867e4a3f290632eadf3d77cc64eac5ed7637050a85b6ad98886b": {
+      "sent_at": 1798717126.497923,
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire"
+    },
+    "5c0eae6f9c49e32ce1815ec34bc20ab5109836f0d635b4db7ea1920fdc3010e7": {
+      "sent_at": 1798717126.497926,
+      "title": "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss - The Information"
+    },
+    "52dd906608e52b58f537353bb94ce867734b3145bfb4550a92a9bc998b07fe1a": {
+      "sent_at": 1798717126.4979272,
+      "title": "Snapchat's $350 million settlement brings teen time limits and nighttime restrictions"
     }
   },
   "telegram_offset": 285742578
