@@ -1,65 +1,5 @@
 {
   "sent": {
-    "9320e06b9b19d0ff696ae96c24a6024d28da441208c64002cf3b2074f07527ab": {
-      "sent_at": 1797493172.842717,
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California"
-    },
-    "210cef58d6b553de63c7eada9a902c4405cec0f7b08e59598fdcb0c098652099": {
-      "sent_at": 1797493172.8427198,
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools"
-    },
-    "a560ceb6ac63c25df944248bb874fca3830bd8b180be329ab6d5b061c240584a": {
-      "sent_at": 1797493172.8427205,
-      "title": "Apple announces $8.5 billion deal with Micron for memory"
-    },
-    "42fd01966ed53dd6f0e49db4a056826060a7457c9d23a03dfe9ab0186cb88840": {
-      "sent_at": 1797493172.842721,
-      "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test"
-    },
-    "c2b4a23540776c4389eb86faa44d8df6e84a05d21137b84f9184deba40c60519": {
-      "sent_at": 1797493172.8427217,
-      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
-    },
-    "5fa57e0215a5ba2c5bcd8f77eacf94442dea91c8b32dffd156f2e3f0520e60a8": {
-      "sent_at": 1797493174.5283387,
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks"
-    },
-    "45f16bc93b5dbe41441004edfb88b61743b8de9a61d68c1f41b80f393e0c5167": {
-      "sent_at": 1797493174.528345,
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact"
-    },
-    "fce018add9fc19c063c253ab14b6af53923eff00e0297792c3094514fae4252a": {
-      "sent_at": 1797493174.5283463,
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
-    },
-    "ece1f2f3a34a8db39cbff4c5d569a728890f8ba56c41048667cd45e8d1a431c1": {
-      "sent_at": 1797493174.5283475,
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan"
-    },
-    "5d6958c43d03c0f24ea8e296aa00092e2ad1de47a907ec0f5d5ef978251cef6c": {
-      "sent_at": 1797493174.5283482,
-      "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California"
-    },
-    "a2c8691da5846ca8f193d88ce8f938d170dceb241d1c73fa6d1837852bb3d096": {
-      "sent_at": 1797493176.2521188,
-      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock"
-    },
-    "c4216e1eab126aa1a1101422e8c2978993e705983b2a4c0395af7b2b2b84fbc7": {
-      "sent_at": 1797493176.2521217,
-      "title": "Google launches Titanium, its first dedicated frontier cyber model"
-    },
-    "a22690b1e1fb83b03485eb2449d04f723e366d34d6f2e213cb1b6854988ea3f3": {
-      "sent_at": 1797493176.2521226,
-      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs"
-    },
-    "b6735b37ee230163dcf3730c0185a3141440f21bc2bb0a7585782b8b384de1af": {
-      "sent_at": 1797493176.2521236,
-      "title": "The unfolding Jensen Huang scandal: a timeline"
-    },
-    "fed20dc922361269a048aa69f46c3f1e2753985043a1908c069d8ef1d659eea0": {
-      "sent_at": 1797493176.252124,
-      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack"
-    },
     "3f9d241190cd30a6460955834f23552881243485c0f3d43e64d2b3b81efa5080": {
       "sent_at": 1797506804.9402242,
       "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds"
@@ -5383,7 +5323,247 @@
     "cadac8ced8d01d689f1f9b6f9d6b4f45487bc3c6f7210a4309a589b897120240": {
       "sent_at": 1798673443.8843272,
       "title": "Honor X90 Pro Max got a Guinness World Record"
+    },
+    "d72b2f981a07608b463d6dac0415b30281b5b79fb96bc8efe4c4654652648505": {
+      "sent_at": 1798709304.4661553,
+      "title": "Bittensor suspected exploited; WTAO crashes up to 91%, chain halts"
+    },
+    "e88d15e0d7f8ccf02e64610cec1e67dd0e4a23b34a18b899201858864c399726": {
+      "sent_at": 1798709304.4661582,
+      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS"
+    },
+    "53d6d1e0fe404d473b6fcfee82bf62dfa16ecb72cc638e959e928dfe65e87ce9": {
+      "sent_at": 1798709304.466159,
+      "title": "Phishers created fake video conference to fool CEO into giving up his password"
+    },
+    "d90c24f43735bab32a3e1a3e50700dfcb11b745f80c504bcfae79d3306fe0b86": {
+      "sent_at": 1798709310.5157928,
+      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country"
+    },
+    "8253144f5c2b182613c9970963d249c367581cf49ba0137530c9adde83c0c1e6": {
+      "sent_at": 1798709310.5157962,
+      "title": "AI in 2027: What experts and investment banks predict"
+    },
+    "bf2188cb28dc2ee504edc5b0107a68fad8714a2cc7ee6058779e5652381019bf": {
+      "sent_at": 1798709310.5157971,
+      "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says"
+    },
+    "89776f88334c24e9612f0f5a52eef4bb689eca2944e8607dfe7bcddba29f752c": {
+      "sent_at": 1798709317.260177,
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards"
+    },
+    "3aeb8d645429a6d917932fdeb3cb2d53fe4debeb98dff9886559fee50e062b7b": {
+      "sent_at": 1798709317.2601793,
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday"
+    },
+    "0724952958ab39926e4c93c0bc13b536545041dcf688169871c02c4b2ad97cf6": {
+      "sent_at": 1798709317.2601805,
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW"
+    },
+    "0e0641930bff5e395baf7a08dce8f45135d01e55dae1c3a62eb731050408f315": {
+      "sent_at": 1798709322.1264207,
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
+    },
+    "04d61f56e071b132db60aef5eddfe13383f9465e4e72a75261da46ba8267f88f": {
+      "sent_at": 1798709322.1264236,
+      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law"
+    },
+    "515b1c40dc84acdd8b9c00d6d7a536328ad266df3d4caf88fd2eec8ad86071e8": {
+      "sent_at": 1798709322.1264246,
+      "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions"
+    },
+    "29329233f41128acbd9317dbd4bf5cea4ff0e93ef1c14fc062748b3df4e9e069": {
+      "sent_at": 1798709328.9862435,
+      "title": "Households warned energy bills will not drop much in April over cost of grid upgrades"
+    },
+    "f26102816a34fe650c1be5f3ba515f8786f78068f4eb7384105fd0476f24f198": {
+      "sent_at": 1798709328.986246,
+      "title": "Firefox has 3% of the US market, but Mozilla still made $783 million, mostly from Google"
+    },
+    "e6d819553a300d458fc4579985869ef5af5372536495e0cde0627a8509d3c225": {
+      "sent_at": 1798709328.9862475,
+      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM"
+    },
+    "58410bf9d2b2f45111f089f2d6061ee39bf22916fc255a1ebd07a6b807f3fc76": {
+      "sent_at": 1798709334.4198782,
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real - The Information"
+    },
+    "c0c4084185b6c0d73af7b3ff745f417fe18ebe96d85744efdbb2abd78e96dcb4": {
+      "sent_at": 1798709334.4198804,
+      "title": "Snap Settles States’ Lawsuit Over Teen Use For Up to $500 Million - The Information"
+    },
+    "f2d601a741300e4ee447128855052d75471d0ac3389d053fc12f0e4e8d161983": {
+      "sent_at": 1798709334.4198809,
+      "title": "Tour Bus Crash in Turkey Kills at Least 23"
+    },
+    "649baab23d10430826ef55573f61057c5af4736ef9979a56984de47cabf17dab": {
+      "sent_at": 1798709341.9017189,
+      "title": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon"
+    },
+    "695bdd3381b77578abc15b92cf82913d105149a1fae2d4c146fcae1b5c6b4623": {
+      "sent_at": 1798709341.9017217,
+      "title": "Hezbollah protesters block roads near Lebanon’s central bank"
+    },
+    "da08ee6e448bd1d3e5826dd4b9037e24210e1d62ecf6a044a0b209b3a4cd5c7d": {
+      "sent_at": 1798709341.9017227,
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help"
+    },
+    "2b958751ad4152007ab04ec54891baf9d45ad0175d157ae536f64b0a54387d5f": {
+      "sent_at": 1798709348.8675773,
+      "title": "US: Trump signs bill banning Chinese cars until 2042"
+    },
+    "3bae4be3ae6baf71f749ba8071ae63aeb7b3e1b6f50069385b6807e0fc640b3b": {
+      "sent_at": 1798709348.86758,
+      "title": "Scientists taking ingenious steps in search for aliens"
+    },
+    "bf081ea07438d2e8a5b95fce1fb2e4950dca84c499f50aba0c0297328f6d98c5": {
+      "sent_at": 1798709348.867581,
+      "title": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration"
+    },
+    "880902d37a492824907f3e907405ec40a988c96dcc8da53e2066cbefbdf13b93": {
+      "sent_at": 1798709353.463464,
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years"
+    },
+    "45d8dcee1d33def2b563416d0731421b9910d3f77b88de1516673da9cc818693": {
+      "sent_at": 1798709353.4634657,
+      "title": "Trump signs legislation to ban Chinese cars from US market"
+    },
+    "0c4b74a63b54ced559f3c572afac046402218418bccde7ca947c3c9847358dbf": {
+      "sent_at": 1798709353.4634671,
+      "title": "Ian Bandes - The Information"
+    },
+    "c0a7300dd650e4a1495cadf64d5a9fb207335e522390075b2e3493b5c195d0ae": {
+      "sent_at": 1798709360.7282112,
+      "title": "Trump signs order banning money transfers to Somalia from or through US"
+    },
+    "901fa4fdfcaeeead162345ca9beb716d94e2a3271755c34ba96d8b6247363f05": {
+      "sent_at": 1798709360.7282133,
+      "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says"
+    },
+    "29c8bed465f3528058e54f460b007fd67514d1b42d0d126d177bd31f759e2647": {
+      "sent_at": 1798709360.7282143,
+      "title": "Moore Threads showcases MTAGR, its DLSS rival with 4x frame gen and reported open-source plans"
+    },
+    "da6ac1a60b57c02e2f27028ac5263ad6396328457a4d024ad5e300acdb0f39a5": {
+      "sent_at": 1798709365.5533912,
+      "title": "Lenovo ThinkBook 6-in-1 concept leaks with side-by-side displays and Intel Panther Lake"
+    },
+    "a0922d12180f622ce9749ae95196d089c3a2ea4d24f549987b89dba5cb72f010": {
+      "sent_at": 1798709365.5533936,
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial"
+    },
+    "aab87a9478a559b3bdd226112551cd0549d8aee34908b09ee729f5a25452ecd9": {
+      "sent_at": 1798709365.5533948,
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042"
+    },
+    "191ab6a7681463c9ff4eeb97a7442c2c5dd0e2e55a2cd43041debb970deeb6a7": {
+      "sent_at": 1798709371.376442,
+      "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death"
+    },
+    "7a4fb405f5a652f52c6f75b19bb181ec1e608b1cbe6f709e5cc74382c9023717": {
+      "sent_at": 1798709371.376444,
+      "title": "Cuban Officials Say They Are Digging In for a Fight"
+    },
+    "90bdb4520c54efc90ab7ee00a5b28fdcfeb38e59bdb9e293c702542c4c8deee8": {
+      "sent_at": 1798709371.376461,
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island"
+    },
+    "3be33c38f04e6b9ec1068d65c4d668f38c1ee9ec61abfabaf8345b231710cc5e": {
+      "sent_at": 1798709376.3195517,
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’"
+    },
+    "77d376f029bc6426d01828631539c090a3e103c0f209c96995a8e145e7a2ce03": {
+      "sent_at": 1798709376.3195543,
+      "title": "China's factory activity contracts for a third straight month"
+    },
+    "50954ae42d79f258f08049298b71698fe092960f5b1c5f995dc1925dce69f395": {
+      "sent_at": 1798709376.3195553,
+      "title": "Gemini Live may soon tap through Android apps for you"
+    },
+    "0bb976fc4c072be9014edb56a4c2e1405701eef377dbfebc6ee7cd42bc45d2ad": {
+      "sent_at": 1798709382.0714583,
+      "title": "Sunrise CEO Warns on US-China Critical Minerals Feud"
+    },
+    "1fdfba292eeea63d8f09c7b70c45258ad15cf165cc4dd10f1eb03fbbdb20b5c7": {
+      "sent_at": 1798709382.071461,
+      "title": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei - The Information"
+    },
+    "2ec3da63712f3a8666e6f02a742442de7e0e73153009fe903ae4cf3a8c353bb2": {
+      "sent_at": 1798709382.0714617,
+      "title": "Trump Considers Blocking Somalis From Sending Money Home"
+    },
+    "b63a3c9be1b483e76f2dddf21173ab686ef49b7b81f206f320d6ef72c4bdcd6d": {
+      "sent_at": 1798709388.231403,
+      "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps"
+    },
+    "e681fa02979704aeb607b7484413ebc1f347b37d9bf83d10e0ddc828f47ab0e5": {
+      "sent_at": 1798709388.2314057,
+      "title": "The EPA won’t pull the plug on its online archive just yet"
+    },
+    "6b85bb2712972d25e96f2fc96f099868351ac0825596b37988d7252cebff7e06": {
+      "sent_at": 1798709388.231407,
+      "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time"
+    },
+    "5500d61453caccc15abdd99e89953aac0f240693b61e2a72618805144334fc88": {
+      "sent_at": 1798709392.2813406,
+      "title": "Future iPhones may get a Camera Control without touch gestures"
+    },
+    "0ed45659ecfb9f554e3343b6402b6747c67b7765e68d25a2931b917335b51ab3": {
+      "sent_at": 1798709392.2813435,
+      "title": "From RSS to AI, five apps Andrew Orr uses every day on his iPhone & iPad"
+    },
+    "e7876ce5df4f052d62b0627bed90de1b8ddada336344b994052081772211d835": {
+      "sent_at": 1798709392.2813444,
+      "title": "Long Before Castro, Dictators Ruled Cuba"
+    },
+    "8001725feeeb8fadde22719bf23ea046b86f65d5c6adeacee906f94a2e59f73f": {
+      "sent_at": 1798709398.5662923,
+      "title": "Trump signs ban on war and death bets on prediction markets"
+    },
+    "5fe0f0b36944e5cf21d23883895b7c632ddedc1a77d1cd131d2cbea5e002acea": {
+      "sent_at": 1798709398.5662951,
+      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons"
+    },
+    "8db7af5db208b6c92c137654ca19ea99adf4785ebf0184ddc54eef55422f8abc": {
+      "sent_at": 1798709398.566296,
+      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES"
+    },
+    "fd057906df80ded8063f0bf41085ffb8d1c346b9d018ace387d07496db5ec473": {
+      "sent_at": 1798709402.4139261,
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out"
+    },
+    "8a03f3365657102c4f3af4259fe83690b3f5a81aed53ced3012770b325607edb": {
+      "sent_at": 1798709402.4139283,
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
+    },
+    "5afb1769ecb4edd13af556ee8a8b4b96a79f0f58e5dd0e5ea17f8c70e44b8449": {
+      "sent_at": 1798709402.4139292,
+      "title": "Prediction market traders are split on rate outlook for 2027"
+    },
+    "92b0b94c5eaee5e02c28f7deca7a12bcb728e2721f603026079a061f1d09c8ef": {
+      "sent_at": 1798709408.1753829,
+      "title": "Pixel's Magic Cue could get a more complete Samsung rival on the Galaxy S27"
+    },
+    "97044607ca29eabdc315ec5d9f6e0acddaa0dc0fd55d3670462341ffe09309b6": {
+      "sent_at": 1798709408.175385,
+      "title": "This is exactly what your iPhone Air 2 will look like, is it worth getting?"
+    },
+    "1d24eb16d67eeae2b02ccae858f65168f55154f3661da32d9ded652e619dfdc1": {
+      "sent_at": 1798709408.175386,
+      "title": "iPhone malware hides data in big company logos"
+    },
+    "d926684a2746dab4fd715699a2d30e8e665fc7f9900437a9a27024f7cc08c8a3": {
+      "sent_at": 1798709412.7138214,
+      "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera"
+    },
+    "3f0ce73a63cb448a4dcbb00ef7a48f2050d4720d9d05d57ba25b0bd8e60c7f74": {
+      "sent_at": 1798709412.7138243,
+      "title": "Is Kalshi stacked against the little guy?"
+    },
+    "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24": {
+      "sent_at": 1798709412.7138252,
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught"
     }
   },
-  "telegram_offset": 285742577
+  "telegram_offset": 285742578
 }
