@@ -1,21 +1,5 @@
 {
   "sent": {
-    "0c2f70b222ec04093604d89add95b19430327d5ce30dce996cbc35ffdf307f43": {
-      "sent_at": 1797593310.8861399,
-      "title": "The shocking methane math of the data center boom"
-    },
-    "b6c5702e96759939f8a1fb5a10a975f89e9e86e1c91202e65544311d3324bdf3": {
-      "sent_at": 1797593310.886142,
-      "title": "Amazon versus Walmart – the race for faster delivery"
-    },
-    "91969b34ea7fca898fd21209413b4bf354d61c6a8b5ea85e97e30c279ac06519": {
-      "sent_at": 1797593310.8861425,
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries"
-    },
-    "714551cfb05caaa7a3c9c7e9bbc37bfb068d438b8b5178c272e8fa72393d938b": {
-      "sent_at": 1797593310.8861432,
-      "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage"
-    },
     "43a51b7fa23f8d550a2fbf5074719ab1ce7aa52a1c6e7d63a79c95d31b585d84": {
       "sent_at": 1797604418.411729,
       "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?"
@@ -6127,6 +6111,82 @@
     "6bfefc7eb2e5c786fa88b181c5ec127acf23e628891da3472b99927603fa414f": {
       "sent_at": 1798798592.6660328,
       "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever"
+    },
+    "79fc99a7d0f1efddd723ca2b8a9aeb43004e4c90fa4fc39c701cee47a71401d7": {
+      "sent_at": 1798803368.9238307,
+      "title": "The rise of the alt AI accelerators"
+    },
+    "8e5c763ac80654f039b929b1a64cfabf9dd64dd2983b66ee828e5ae1dbb94ef9": {
+      "sent_at": 1798803368.923838,
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+    },
+    "3bd432301437c7d875184ddd1e985d0ea6d2442fb2908429d74cfe561dadcb4b": {
+      "sent_at": 1798803368.92384,
+      "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers"
+    },
+    "a2a79e5d9dc0183f10fda704c3e0af9b253d0ea8074ab1842629d07c8ba5f609": {
+      "sent_at": 1798803376.4964044,
+      "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design"
+    },
+    "fa331eadb92591a7443d149bfbd1d7d36de6152845baac1fd7ab8a0b297fd2b7": {
+      "sent_at": 1798803376.4964073,
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry"
+    },
+    "63984da381ace4ede4465de485488e807bc39cf5c0682544d1cff02c8a42e32d": {
+      "sent_at": 1798803376.4964082,
+      "title": "Best Humidifier for Home, Travel & More (2026)"
+    },
+    "7a989c4ce87ffcd6d74012351cb9368fff8320c8f927448d0d58502cdb14b54a": {
+      "sent_at": 1798803383.7029629,
+      "title": "This new Safari threat can steal your private iPhone data just by visiting a website"
+    },
+    "2a568c63fa6c69171894a9ffeb3d41fe814898c9a8cbe85a6752c442719526cc": {
+      "sent_at": 1798803383.7029655,
+      "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on"
+    },
+    "ed97c4fcf31851f729b74851c10ed567fbb0dcf2e312a0a134a979e5c0e2b7c6": {
+      "sent_at": 1798803383.7029665,
+      "title": "Best Portable Blenders of 2027: Ninja, Nutribullet"
+    },
+    "30789ef60e534f7cc4c190e2b3262c7f4e4da8edf755b372d17e90684434e576": {
+      "sent_at": 1798803387.6577332,
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
+    },
+    "d0fdda57575cf24f4725d7a0e69ca14a63c22677ddf4bb86b2b5a98a1fcc806b": {
+      "sent_at": 1798803387.6577368,
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible."
+    },
+    "7b4550be327a8f29ae3dc5aa65ef7fba13c809610f279677a22375618e1ea447": {
+      "sent_at": 1798803387.6577377,
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules"
+    },
+    "774992197c58c0e587a1cbb6257d660e9d7c92b05d698938800ab421ba577e34": {
+      "sent_at": 1798803391.057451,
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups"
+    },
+    "e9b1995964ca95cf85e4996ab740f60fd681874466c770ffcb4243ba8a4e43ce": {
+      "sent_at": 1798803391.0574539,
+      "title": "Ukraine reports six civilians killed during new year truce with Russia"
+    },
+    "5618709edc3e0d53926b6a4f5726545cfe4e51365af4386de1fcb81033f9d199": {
+      "sent_at": 1798803391.057455,
+      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer"
+    },
+    "a8df22e150504f314fe9ccfc50f04bbc4cf4ddd5c7269591d6cdfc76402c692b": {
+      "sent_at": 1798803394.5516818,
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?"
+    },
+    "1f6030d6a148bbcd3d229885a0557ec923b12bc7d63716bbf534af8aad0af108": {
+      "sent_at": 1798803394.5516844,
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
+    },
+    "b2a6e4a7eacfe7db7e3b6027d74dc5933629f79352c8bdd69e943ae1b6516d9c": {
+      "sent_at": 1798803394.5516853,
+      "title": "The 17 Best EVs Coming in 2027"
+    },
+    "c0c75e52a1cfd3414f16d32b45678e9e518e335ae989d3ac7854ed4fb3dab437": {
+      "sent_at": 1798803397.3641782,
+      "title": "Here's how to (try to) get T-Mobile to lower your monthly phone bill"
     }
   },
   "telegram_offset": 285742579
