@@ -1,57 +1,5 @@
 {
   "sent": {
-    "43a51b7fa23f8d550a2fbf5074719ab1ce7aa52a1c6e7d63a79c95d31b585d84": {
-      "sent_at": 1797604418.411729,
-      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?"
-    },
-    "7a53798954038d45888b0821e3f6894521bd887235105b6b15694bb70a7b7131": {
-      "sent_at": 1797604418.4117312,
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines"
-    },
-    "06c460a997b4fa7ba0868d95eb49833cd7e3e4ece048ebe4a76d6ea77f989d91": {
-      "sent_at": 1797604418.4117322,
-      "title": "TP-Link changed its name to Arqorem in the US"
-    },
-    "6fd8cf8f99f9ab02146a0821252fe3bf6dd0a80f6b3cc29606811bbd77be0164": {
-      "sent_at": 1797604418.411733,
-      "title": "Eurobites: Nokia facing management exodus – report"
-    },
-    "a6e5a764e5dc6f4a235d5d4dbebae3e57ecc7f450ebd4b5b9fadad5d27fcd3fe": {
-      "sent_at": 1797636155.717984,
-      "title": "ChatGPT’s Skydive voice control is now on Windows"
-    },
-    "fcd8bf9322510167f8672c9752f9b72c505fdc9d15bad6921994ffc12a99289a": {
-      "sent_at": 1797636155.717987,
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients"
-    },
-    "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74": {
-      "sent_at": 1797636155.7179883,
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
-    },
-    "4f5141162926b6560ce464897bab88b2e6d86f1e935376d0261f91a265605e50": {
-      "sent_at": 1797636155.7179892,
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
-    },
-    "7108c3241460b7e4ed73b6f4fabb476125b7c829563b5a7517d82a522303613b": {
-      "sent_at": 1797636155.7179902,
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries"
-    },
-    "ce06094062895c588ad3aed0c8dac41cb306924cf056af495c4ccf606fbb81e1": {
-      "sent_at": 1797636161.0793695,
-      "title": "Google launches Gemini Helium AI model that can cut coding costs"
-    },
-    "805e1c5c287dd9dc67dff4e2a7d4f6aff8a754198f7a518cc805de61a9b73f0d": {
-      "sent_at": 1797636161.0793765,
-      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend"
-    },
-    "8aba922f1f88c8e1a9f3c9a517dadbc68741a9078e9910b6c3782ca7333c8782": {
-      "sent_at": 1797636161.079379,
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’"
-    },
-    "3e2850d4234c57a3b587ecdbd1761655406612580fe21ccffed328474fa6c99a": {
-      "sent_at": 1797636161.0793803,
-      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
-    },
     "1169268bea83ed9d7ca3a0cedb489dda7dc6e5bf1e9fbaabb47d4d0d9c30fc35": {
       "sent_at": 1797679318.5521672,
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems"
@@ -6187,6 +6135,286 @@
     "c0c75e52a1cfd3414f16d32b45678e9e518e335ae989d3ac7854ed4fb3dab437": {
       "sent_at": 1798803397.3641782,
       "title": "Here's how to (try to) get T-Mobile to lower your monthly phone bill"
+    },
+    "b2052c8563dd52f9d310bb66659af98b0714a15454133457d326e117ca806809": {
+      "sent_at": 1798845969.1438792,
+      "title": "I made my own SteamOS laptop. Now I know why Valve hasn’t"
+    },
+    "793580c4813a0b4da061ce3c314d4d64fdbe7f712b84b986a7a07a6044495944": {
+      "sent_at": 1798845969.1438823,
+      "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims"
+    },
+    "526f960b114c6355c0ebae7ca6dd2e676fc78de9003818fa9f43bfd918e0d5a9": {
+      "sent_at": 1798845969.1438835,
+      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs"
+    },
+    "b8c445a56ffbc49e3f118e61d05ec81ed2bd4e39993379a40b5c066be5f70fc6": {
+      "sent_at": 1798845972.8915663,
+      "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4"
+    },
+    "af9877b3452aab33514f2c77a14b501de40187741c8a0834fe4c48a2487b2b1b": {
+      "sent_at": 1798845972.891569,
+      "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs'"
+    },
+    "37b316b6bfc0760f17f1bb13d408c2e56be1c97a259abdab8a0d3d8e435b66c6": {
+      "sent_at": 1798845972.8915699,
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers"
+    },
+    "98d699095c9e694d0241d2e315dde4d28eeb8a3d7921bff03706ad4c60daadbd": {
+      "sent_at": 1798845977.7681797,
+      "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer"
+    },
+    "3d0fd9285950b13fbbec01317440fecdf91c57f7fe7674534b44e01b1d416954": {
+      "sent_at": 1798845977.7681825,
+      "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida"
+    },
+    "3b150ceda9b2beb2eceecb8bfa44d127caff38325a1048cac972e8663ede27a8": {
+      "sent_at": 1798845977.7681835,
+      "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI"
+    },
+    "39ba9223fe8fd50646ecc3b8a6a19ec2a8ec90f5bf100bcd4faafee4af915c83": {
+      "sent_at": 1798845982.0783827,
+      "title": "Who will control your PC in 2027: Microsoft, AI, or you?"
+    },
+    "4e3792982a6543fb209c14bbf30726fc03f27c10b04f942500d11cdc30381fe3": {
+      "sent_at": 1798845982.0783856,
+      "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue"
+    },
+    "866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90": {
+      "sent_at": 1798845982.0783868,
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations"
+    },
+    "ffc7a80841f0897d88ded4b864527bce32d07ef1a4c148504238f4a4e762b4c6": {
+      "sent_at": 1798845988.9517117,
+      "title": "Just how dangerous is the theft of Google’s most advanced AI models?"
+    },
+    "f942c08beab53cdd4972f3ec7096da3641aa0fd945152542d73d3b9e4fabfdf6": {
+      "sent_at": 1798845988.9517145,
+      "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin"
+    },
+    "2e1d2af3602328b6442017c45a51d529ba8caeb52a8905279452c0879447d1b3": {
+      "sent_at": 1798845988.951716,
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown"
+    },
+    "c3cbd76e8e75aa617399f6c5859c7683289fa5d942ff8b9b41cd62905e167db6": {
+      "sent_at": 1798845997.4400556,
+      "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti"
+    },
+    "4eca8e7c5cd438f6dcc1622e133e8df9a7221d8551fc9c0377e9891c829f6027": {
+      "sent_at": 1798845997.440059,
+      "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline"
+    },
+    "af25e6f912983f5d9b409eedc1b230b825f4b8e20962d8ece2c0fd32d4bce171": {
+      "sent_at": 1798845997.4400601,
+      "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon"
+    },
+    "e234e27d94f8dbb5e0f3aaff4cc259dacc96068d2344276fece9785a8255d9d6": {
+      "sent_at": 1798846002.8014908,
+      "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192"
+    },
+    "244022302ccb6015bfd8b43120d4fd0adda28c781b4d146e8724b05ec5f64bfd": {
+      "sent_at": 1798846002.8014936,
+      "title": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November"
+    },
+    "7190a840516140b455e57c645d14c081d5a6f79c1ddd3bdeddaf99c02abd9464": {
+      "sent_at": 1798846002.8014948,
+      "title": "Save up to 53% on Samsung monitors, including OLED displays"
+    },
+    "a7e7fc1e68f2e045bf0ae95c2548bd3a2bd2bf49b7e80aab879cff3b8b5d196a": {
+      "sent_at": 1798846009.0817199,
+      "title": "Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD"
+    },
+    "da8f3a969db548b954863910e3efda4e6eab5113297468d69c85027287ebc9ce": {
+      "sent_at": 1798846009.0817227,
+      "title": "SPACs are back, and robot makers are lining up to use them"
+    },
+    "253e26c445574aec4dccac62f59e688f674ca199390d0726561c30d6766c8ed3": {
+      "sent_at": 1798846009.0817235,
+      "title": "Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font"
+    },
+    "06eadc98ab6f082a49a4207aff8c3305fc39a61c782f40731241acfb2c377d5d": {
+      "sent_at": 1798846014.8895245,
+      "title": "Sick people face stress test from Medicaid work rules"
+    },
+    "d8d86bc1debc52e49275b4025fb357c8ae80e2b2cf5cde62782b217bf1c1eb04": {
+      "sent_at": 1798846014.889527,
+      "title": "Deals: the Galaxy Z Fold8 is $300 off, while the Z Fold8 Ultra is $400 off"
+    },
+    "36acc1d6577328877e2890c3523b3bec6c94a709cc83ddf346504304fc9df211": {
+      "sent_at": 1798846014.8895285,
+      "title": "Google raises Pixel 11 prices by up to $350"
+    },
+    "aa15fdda559ed516a6e4d99ad96601290e4633cbf1a63423693ce18687a2e7e6": {
+      "sent_at": 1798846023.16222,
+      "title": "Google Pixel 11 series prices go up across the board"
+    },
+    "4c7133ffdcfc86a6639b1c1d83f92c7b1f23f96636ef9909c73fb19d00f74079": {
+      "sent_at": 1798846023.1622229,
+      "title": "Apple's M5 MacBook Air drops to $999, save up to $299 for 2027"
+    },
+    "f774d2a99ccc693eabc2134119a10e4a45b0a6e8790bfc87a6aa79abc670a5b8": {
+      "sent_at": 1798846023.162224,
+      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA"
+    },
+    "0a6a63f2718ddbdf85457b905a948fbc729e7e67880024b9ef0e8a3ba85b3634": {
+      "sent_at": 1798846027.783266,
+      "title": "Cuba marks revolution anniversary amid questions over US strikes"
+    },
+    "5e3c7b10b856e30a3311622eea8663ed7b2c12021b4df6e02567205ec1996395": {
+      "sent_at": 1798846027.7832694,
+      "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says"
+    },
+    "e8fce79c4a0cadc9000713d56c9e9d3046a86cd18955253664d588c29b9c0522": {
+      "sent_at": 1798846027.7832704,
+      "title": "The NSA says it's time to replace the encryption behind much of the web"
+    },
+    "34a2e2685a1654a2e0a0158028ff20559a045faa7d50124c4611360b49424a84": {
+      "sent_at": 1798846032.9364493,
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities"
+    },
+    "38cf3dadcbeb78202845a486d8fc5ac71c00c05b1873716e87a95784724bc241": {
+      "sent_at": 1798846032.9364524,
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code"
+    },
+    "01bb2f7ac7bab79ba537b724b20a4825e6dbec0ddc1afb048f923c747f75df5f": {
+      "sent_at": 1798846032.9364536,
+      "title": "Galaxy Z Fold 9 camera details leak in new report: is Samsung copying Apple’s iPhone Duo?"
+    },
+    "bd07d5ec85cb295c28588ba237e0106c757255237a1a8c6676ebf70dcd9c2157": {
+      "sent_at": 1798846037.6360414,
+      "title": "Samsung has reasons to neglect the Galaxy S27, as 99.6% of the profits came from semiconductors"
+    },
+    "c095ac268ded236d2f29cb546efa15eb98fc79795769fe1eb8e4adecab661eeb": {
+      "sent_at": 1798846037.6360447,
+      "title": "How I turned a dusty old radio into a 24/7 music station"
+    },
+    "b55fb9cc948957a331ce9c4545885f7d82687611b39e9e591fe537ec89c4dfb0": {
+      "sent_at": 1798846037.6360455,
+      "title": "Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats"
+    },
+    "739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4": {
+      "sent_at": 1798846042.2308958,
+      "title": "Meet the new tech laws of 2027"
+    },
+    "1d4d1be528aef201bb9adb50e6a961ffc4301e37ed1e1c85e113ce8f4f0b66fe": {
+      "sent_at": 1798846042.230899,
+      "title": "iPhone 20 rumors, HomeView update, and Apple's worst moments of 2026 on the AppleInsider Podcast"
+    },
+    "e512dc349d5f47118680bd813f90f445834d1bf384cd04c61fef9c9c2351fecd": {
+      "sent_at": 1798846042.2309005,
+      "title": "Severe storm washes out New Year celebrations across California"
+    },
+    "bc4106535baac5e59a0e3e01970ba30f1237bead754a4dbcb952d7ab2807a4b7": {
+      "sent_at": 1798846048.3416498,
+      "title": "AirPods Max 2, Siri AI, & terrible rumors: Apple's worst moments of 2026"
+    },
+    "41a2d3805936d87f0d3e3c7292d437d18b14df9c29b71a7dd9c14e4c6dda0b25": {
+      "sent_at": 1798846048.3416524,
+      "title": "Samsung Galaxy Buds On could get two new colors"
+    },
+    "ac7dd0e84ab9364ab4824ece1fb2b7e86bf72c9ea74f3e8d34cb7b8ef404eb0f": {
+      "sent_at": 1798846048.3416536,
+      "title": "20 years before the iPhone transition, post-Jobs Apple was evolving for the first time"
+    },
+    "417f191f41c624de2d6d49fd347ec50b75c91c9ad72dffeff40de1c3419e8e58": {
+      "sent_at": 1798846053.6994236,
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy"
+    },
+    "f0ee2c641ee23c075c68b6778b307dfad44f366da50552f933babd441c641567": {
+      "sent_at": 1798846053.6994264,
+      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design"
+    },
+    "75c77e50ae18f584946ff9bc5bfab33902bbfeabcf4c1005d5654b178e718992": {
+      "sent_at": 1798846053.6994274,
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact"
+    },
+    "97d5a770dde67480469100960afacddf67427a2f4ea8fc643f8802acf62f414c": {
+      "sent_at": 1798846061.410985,
+      "title": "Redmi A8 Pro 5G gets its chipset and battery confirmed ahead of launch"
+    },
+    "f721b6672e2d1b6a87e64161dfc320c0438ce62cf19584963678f24a732c0a5c": {
+      "sent_at": 1798846061.4109883,
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans"
+    },
+    "a7fcf28dbb316802470ca6d90377c04b35aaa6db361cab725ff2e3ceb0331532": {
+      "sent_at": 1798846061.4109895,
+      "title": "iPhone Duo 2 and iPhone 20 Pro: Apple’s 20th anniversary iPhones sound so uninteresting to me now"
+    },
+    "c25e8fdbe08397e0d89ad84ca3426c6e14c04f53311f56aa3452c304280c6ae8": {
+      "sent_at": 1798846067.546698,
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor"
+    },
+    "d8c98a6cf2177674c7d92f51011ca24449f7fd0c27a3c2def0c24e9dd3f125ee": {
+      "sent_at": 1798846067.5467007,
+      "title": "Did Iran supply Cuba with drones? What we know about US claims"
+    },
+    "8b2fdaf1765a99dadfe5b135c9bd2cf01b0de6d320777d98774ed47fa46047bc": {
+      "sent_at": 1798846067.5467017,
+      "title": "Check out dummy units of the Samsung Galaxy S27 Ultra and Galaxy S27 Pro"
+    },
+    "cb781c37d52e7f5f7242aba380bfeb01b98b1da9abed3069d60063b34eb61bde": {
+      "sent_at": 1798846072.7608712,
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor"
+    },
+    "036d873aa9ec28fbda6f8b1f8eba960a95cd6b921d2378efb7c4844f39bd8d48": {
+      "sent_at": 1798846072.7608743,
+      "title": "Five apps Andrew O'Hara uses every day for work and play"
+    },
+    "1c6122295b98959bfb97fa37f6eb4e7c887882d669fa9ca82901fbf8ee027f39": {
+      "sent_at": 1798846072.7608757,
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends"
+    },
+    "4423025a145830009e5fcf23c173b9ab49ee7b4a4b99b70bd9d9bc1954db153b": {
+      "sent_at": 1798846078.534998,
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data"
+    },
+    "3ca96099f58f6cc3b0cfa2a8568dbb96c039b0c4c59af8e875659d0585baada9": {
+      "sent_at": 1798846078.5350013,
+      "title": "25 AI courses for $14.99 is the easiest New Year’s resolution you’ll keep"
+    },
+    "97e439f4ffa27f727e8fa0e459653612c51475f6b1c5a7348b7d25439ed2c036": {
+      "sent_at": 1798846078.5350027,
+      "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions"
+    },
+    "87f7287174fa4bf66a91cc516fa92d6484861b70ad4bbdd1debfcd719fd56455": {
+      "sent_at": 1798846083.2755296,
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests"
+    },
+    "e2ab916670407976f85caaf42bb9bbde5be08fd6fab303c74b081ea16489466c": {
+      "sent_at": 1798846083.275533,
+      "title": "What might happen if the global cost of living crisis continues?"
+    },
+    "c611fe681ae4f9245dfd54496ef4cabff74b481006baaebce9be8923f4815c29": {
+      "sent_at": 1798846083.2755349,
+      "title": "Elgato Stream Deck+ XL review: still not necessary, but even more compelling"
+    },
+    "0fa85c3822e563949eba79ee8cfe6d2e4b8c1ec2923a5dacd8e113192805235d": {
+      "sent_at": 1798846089.689489,
+      "title": "Photo of leaked iPhone 20 Pro component provides an insight into Apple’s design plans"
+    },
+    "7167dd1350e25ccc28ebc638214db622abbbb1b92711fce3cf2e26cb5bcdaa9f": {
+      "sent_at": 1798846089.6894913,
+      "title": "Possible Apple Music app revamp puts AI suggestions front and center"
+    },
+    "eb2d0efa06d800712df807b9eeb7bd2c0f20110da535a1c4fe94ce3b90b9966c": {
+      "sent_at": 1798846089.6894927,
+      "title": "Cuba relying on China to develop drones, US intel assessment claims"
+    },
+    "7714b965e21bb8a66dd7456123c1f25994ee67e625d01734234a57f93b67632e": {
+      "sent_at": 1798846094.92463,
+      "title": "Inside Havana shipyard targeted by US strikes"
+    },
+    "9cc5ab8153ae49dc59ae7b14ca70d669f3c0e02b416af48d21203537f7485786": {
+      "sent_at": 1798846094.9246325,
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank"
+    },
+    "a24ef947d9f92080e37001f8117acdc39ec5ffef598beb104e0bab59ace86a42": {
+      "sent_at": 1798846094.9246333,
+      "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation"
+    },
+    "b434dbcb58b2804422bd210aeab194e619cab1734ea757fadca2eacd256e500d": {
+      "sent_at": 1798846096.1651866,
+      "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan"
     }
   },
   "telegram_offset": 285742579
