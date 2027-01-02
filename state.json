@@ -1,13 +1,5 @@
 {
   "sent": {
-    "1169268bea83ed9d7ca3a0cedb489dda7dc6e5bf1e9fbaabb47d4d0d9c30fc35": {
-      "sent_at": 1797679318.5521672,
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems"
-    },
-    "737cee4ddaf7c6ab86cf89912d69f5528f68c1c047ef6f4e37b4e6e2b129bef8": {
-      "sent_at": 1797679318.55217,
-      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers"
-    },
     "f052391d4d42d6975e68e905c933685632bbcb315c878f1a64bae6aa6ecee897": {
       "sent_at": 1797722449.8583796,
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
@@ -6415,6 +6407,278 @@
     "b434dbcb58b2804422bd210aeab194e619cab1734ea757fadca2eacd256e500d": {
       "sent_at": 1798846096.1651866,
       "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan"
+    },
+    "88ed17ed2c5d752bc4d34eb276759e94c8547bbab85911e383a9a4fce056d35f": {
+      "sent_at": 1798889017.3914826,
+      "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain"
+    },
+    "ce876476393e4275247d2b9453057df7708a0300f5870323cb2630935d6dc79d": {
+      "sent_at": 1798889017.391486,
+      "title": "The road back to war: Inside Trump's decision to strike Iran again"
+    },
+    "f59bd34bcc6239387896cd527e56fe4e4159e86dcc034e27fad0af4074b77cc0": {
+      "sent_at": 1798889017.391487,
+      "title": "House Democrats make it much harder to oust Hakeem Jeffries as speaker"
+    },
+    "bd7a6bdde5f69b57bfae2e3ca291bd9c27ea7823dd4af8a01bcf9a68b80b0630": {
+      "sent_at": 1798889023.0599174,
+      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions"
+    },
+    "bea22747e4f882d58c9eaa8a25c5fb17c85ba5c915d69101ba8d58ca5f95e1b5": {
+      "sent_at": 1798889023.0599205,
+      "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses"
+    },
+    "e93500732302cb4ac4167914bca879ed2cef34e81243fc6a1f7912d030f719d6": {
+      "sent_at": 1798889023.0599215,
+      "title": "Trump threatens Iran obliteration as war reignites"
+    },
+    "4b4b8f78da2f560d7c1523c6b6e039ce4ee1dee32fced012b6e13036c92a047f": {
+      "sent_at": 1798889028.465125,
+      "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan"
+    },
+    "1dfb4703b3d4d4f971eccd2f21bbe0081fe77b42e06165b54559bbc01f3ae569": {
+      "sent_at": 1798889028.465128,
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks"
+    },
+    "312f5a9b865ed75518c17c98da45fb99be1a635e01becc4827bbfa798d9a9d46": {
+      "sent_at": 1798889028.4651287,
+      "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power"
+    },
+    "cc46da9ee85eda06feed25361607657446a44680ff4503c6a2193e8387d0f4e4": {
+      "sent_at": 1798889033.2118497,
+      "title": "Deal: the Xiaomi 18 Pro and 18 Pro Max are up to £150 off"
+    },
+    "3640f33d099014139b3605383422eec676a49a1f4872713329a45617be831da5": {
+      "sent_at": 1798889033.211852,
+      "title": "Visual Studio Pro 2026 runs on ARM laptops, and a lifetime license is $19.97"
+    },
+    "07f1a4ebb00b2904e85b0096cac9ae3f64f3122dc70cefcc39cc11b604101954": {
+      "sent_at": 1798889033.2118535,
+      "title": "U.S. and Israel launch major strikes against Iran"
+    },
+    "f240cf0c2dd130953c5d1623e292e9e666671dc639a4138522fd2392b47568ce": {
+      "sent_at": 1798889039.3553164,
+      "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history"
+    },
+    "060c3e677aa322bddfed08a1863c41dc3d74b884b61e0e4069017dca8ced2a42": {
+      "sent_at": 1798889039.3553188,
+      "title": "Honor Power3 hands-on image leaks showing off its burgundy design"
+    },
+    "9763a877420db5034d9da54621226525f0286a1868942e764a344ff1489a0556": {
+      "sent_at": 1798889039.3553197,
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia"
+    },
+    "04b7795b3fa18640e21fae37879ded8cc221aae393529179fbef0fbb62424ae3": {
+      "sent_at": 1798889045.696575,
+      "title": "Samsung Galaxy Z Fold9, Flip9, and TriFold2 memory options leak"
+    },
+    "b74bbb915e8b968e846c04dd86200726ab70725d64e3eee2fbdab29e8d3f9f14": {
+      "sent_at": 1798889045.6965783,
+      "title": "CEO’s 2027 New Year Message"
+    },
+    "0fc287e324350bbdb67091efd243cd65fe5dfc8d625da599ec63a48fb518f391": {
+      "sent_at": 1798889045.6965792,
+      "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support"
+    },
+    "8383cde9f47e0b5e1a234e16c5b30f54cfed5935bda6b6421e7b6010b32c0b52": {
+      "sent_at": 1798889051.849806,
+      "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations"
+    },
+    "1a91550b97d43feb5800b2b1475cdd15cdc59fe4f7ff48562f170c3dc053602a": {
+      "sent_at": 1798889051.8498085,
+      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation."
+    },
+    "60a03ab3990e5a9a2946180d7c1396eb0060bc12c8601f2688df41ab6c5472ec": {
+      "sent_at": 1798889051.8498094,
+      "title": "Democrats, poised for new power, slam fresh Iran strikes"
+    },
+    "3da9c4c7b5a878e86c0b1ee6ec7d38cdfe7be9fc7c8440c4175f0e441c2a7826": {
+      "sent_at": 1798889058.302667,
+      "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply"
+    },
+    "0014a4637f9f0b4b9d419b2c2f47c4ab45e64fe043305a91e4cb7f9e1e2e7666": {
+      "sent_at": 1798889058.3026698,
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub"
+    },
+    "caafe860693d2b18fcb585ac798c12e20da11cf379898ef5979de9d6a2cf81b9": {
+      "sent_at": 1798889058.3026705,
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’"
+    },
+    "6b2ca3e2cd37e42d3b3717e9285131d1847debf1376004527cac469b15607f7f": {
+      "sent_at": 1798889064.6114402,
+      "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?"
+    },
+    "88bdf48070aaa98af888e728db8f05a2ac882a0e15b516f21fcdd11ef48ad83c": {
+      "sent_at": 1798889064.6114435,
+      "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach"
+    },
+    "d3721827e8985ddb7beffc3510625892fa188e9e26d9471e8e06ba8983aeeeb4": {
+      "sent_at": 1798889064.6114447,
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says"
+    },
+    "e5dcaac8c37a384cfc3c8a5c01f058104c3804431bbc3dc9ffcda5f625d4ce36": {
+      "sent_at": 1798889068.674366,
+      "title": "Children among the dead as US-Israeli strikes hit Iranian homes"
+    },
+    "e40bf395cd799771aa02d467318c07df5f813f81be4d5768cd91bb7092627ae2": {
+      "sent_at": 1798889068.6743689,
+      "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable"
+    },
+    "e5772d07d33c6ad0f46f37807cb70b2873b3537bf06b12cc0f99b9b1459afaaf": {
+      "sent_at": 1798889068.67437,
+      "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal"
+    },
+    "eab6745713fccff7a7e1dcbeb1abfc2b5389c0abf6fadbd8c448e56712494255": {
+      "sent_at": 1798889074.8833644,
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
+    },
+    "bc5e625a8d6c0e785da716a818a77f374117a9b83ba882dd8b45fc04a9d0c79c": {
+      "sent_at": 1798889074.883367,
+      "title": "Inside the ScyllaDB breach: a build-monitor zero-day that reached the cloud control plane in 17 hours"
+    },
+    "f9883d2cf3a50d026b8eb8e4eacb4a4da95515d54708d5fbf9922e34e8a9c44d": {
+      "sent_at": 1798889074.8833685,
+      "title": "What I Saw at the Cuban Site Bombed by the U.S."
+    },
+    "b1097c15a0662ae0766698977043644fe556f723c9f1831283f46d60b9436139": {
+      "sent_at": 1798889077.288614,
+      "title": "Google hikes Pixel 11 prices in the US, UK, Germany, and Japan"
+    },
+    "fad7ad21966700afc53b84bbd6b534495a163149df724a9f2add413d265cf122": {
+      "sent_at": 1798889077.2886167,
+      "title": "Congressional leaders were briefed before the attacks."
+    },
+    "231af15e497218ab38df12ceda164457cf105c4381a8b2a78306d4a62215faae": {
+      "sent_at": 1798889077.2886174,
+      "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials."
+    },
+    "7d922b3b996f4c30274426188f3a30735171c37cd3182ccba36316b7e9912010": {
+      "sent_at": 1798889078.5565517,
+      "title": "Lebanon’s prime minister calls for ‘reason to prevail.’"
+    },
+    "53f6c93127097c1c140551fb8bacd1056aadceb5e2c9f2c836a7d3f157934da2": {
+      "sent_at": 1798889078.5565543,
+      "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’"
+    },
+    "c615b45a020f74e36020391c6b633188f56f81ea4c440e46b021ed03822ee87c": {
+      "sent_at": 1798889078.5565553,
+      "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation."
+    },
+    "fbe6ad577c64bf13a8467a1a316b505fa34b7b151264279f23d70dd88ebba632": {
+      "sent_at": 1798889082.2315056,
+      "title": "Anthropic Says It Mistakenly Shared User Data with Vendor - The Information"
+    },
+    "11c4a375576e732dd7cdeee1627351863a4140dece4ee0f296095968201d4e52": {
+      "sent_at": 1798889082.2315085,
+      "title": "What sites have been targeted by the U.S., Israel and Iran?"
+    },
+    "cf444bc9b09db23362be5c0e3060a3b5f6db8ba52d832cadcbf3c55199a303b0": {
+      "sent_at": 1798889082.2315097,
+      "title": "Why have the US and Israel launched fresh strikes on Iran?"
+    },
+    "1892d19e19364faf63df8057f5c9cc6f74457851e15da6799f06349ed0c9f6cf": {
+      "sent_at": 1798889089.03598,
+      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live"
+    },
+    "bd294cd64077e99d872e614afd6f2bc07741c67ed940f81f4c43f0902efb26ae": {
+      "sent_at": 1798889089.0359828,
+      "title": "US, Israel launch new strikes on Iran as Tehran retaliates"
+    },
+    "06a0b50bc41e2942fae6d2095d61f2535a54a32fd44891e469c72f942338f962": {
+      "sent_at": 1798889089.0359838,
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+    },
+    "be7b29f3a249ba769113dbf68211d7312b9271c66071251a6fb9bdbb64281943": {
+      "sent_at": 1798889095.2118297,
+      "title": "India news: Modi calls for de-escalation amid renewed Iran war"
+    },
+    "c0638b4a44bd8050e5f89923568088cb0d9ea351f5798c946e11f76dd9bdd769": {
+      "sent_at": 1798889095.211832,
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+    },
+    "51ea2b9fb6925cfc45f114fa17e7db78b9ce1473b1063194cfa7cf0fece16d71": {
+      "sent_at": 1798889095.211833,
+      "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal"
+    },
+    "576a8301faa47eab70be135a1e1374aaf4738badbfe51e104baac633b47753a0": {
+      "sent_at": 1798889100.932262,
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress"
+    },
+    "e537754688db1c0e119302cc812c9fcbd4f678e21c0cff93ece58115024bbb74": {
+      "sent_at": 1798889100.932265,
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+    },
+    "241190925c47d99dc447b6afd373c3df04c727f1b348b005183ef77f8c9a32b2": {
+      "sent_at": 1798889100.9322662,
+      "title": "Snap's $350 million settlement includes increased protections from online predators"
+    },
+    "6f93eaf5d26731cba7be8737a0558b4d863a5c69cdf60433cb8c5862bd6c06d3": {
+      "sent_at": 1798889104.5979323,
+      "title": "Iran’s military says it has launched a ‘crushing’ response."
+    },
+    "6fb211c1744f9156e9f969e371353864f9f9e84e63a60649a5266564fbdb3559": {
+      "sent_at": 1798889104.5979352,
+      "title": "US, Israel launch strikes on Iran, Trump and Israeli military say"
+    },
+    "3262735e590257e529e66257f2b07d170bcd3bde1980bc5484fdae2f27133004": {
+      "sent_at": 1798889104.5979362,
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran"
+    },
+    "e89ded99768493a1653a22c62d96fc6a77be6ecc543889d724442a6bb2484efa": {
+      "sent_at": 1798889108.3416708,
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes"
+    },
+    "bd3e3b56c8768667d23a8d2e6f4b106d8a967d3755f65cad1f06c182ae7207c4": {
+      "sent_at": 1798889108.3416731,
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread"
+    },
+    "d07f1e768a54b4cd1439ff08c18463821a9785d438889d8065880865d37d2763": {
+      "sent_at": 1798889108.341674,
+      "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29"
+    },
+    "587d8c9d9d48a7bdb52d6b3b242d6b573a520593162a8556c11f3eb2687d6e27": {
+      "sent_at": 1798889112.9132323,
+      "title": "What we know about US and Israel's latest strikes on Iran"
+    },
+    "2c3379cafba7d4dfb6020f82734050e605e1271f46cc732af6b802a28205179c": {
+      "sent_at": 1798889112.9132354,
+      "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back"
+    },
+    "ea9beba43e36fbe2fdb3d6cdf654a04a9256b135e115b28e4abb799b6c400bf6": {
+      "sent_at": 1798889112.9132361,
+      "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers"
+    },
+    "61be0f89f0318ecaa29ee782b6729fa73b0b256f0a1b4e3fd81245b5949e5ed2": {
+      "sent_at": 1798889116.8284988,
+      "title": "America’s military supremacy is exposing the limits of its power"
+    },
+    "b241444854c21fc1df2ecb5df0a873032c15d5fc7f7173a6be830d042f42685f": {
+      "sent_at": 1798889116.828502,
+      "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos"
+    },
+    "bf265354fa89f1dd6e1ba5b498f53db44501a8b6d9c3084c0e59d0ab717631d8": {
+      "sent_at": 1798889116.8285034,
+      "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects"
+    },
+    "95357bcba50453776e79c23ce0e2f58664ab28fa4cc7bcc39b72f2b2008ad664": {
+      "sent_at": 1798889120.3346975,
+      "title": "Here’s the latest."
+    },
+    "0791e10d5bace76b1edcdebf011e001298f3919f15eb1da70780f24c65e3cd06": {
+      "sent_at": 1798889120.334701,
+      "title": "Taiwan's vice president visits Austria amid China tensions"
+    },
+    "967a10675ce826066943db2665f35d253cb6a3fc4732544b7e5d6d2eeeb505d4": {
+      "sent_at": 1798889120.3347018,
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East"
+    },
+    "108638f49d5e3d69272cd97d9b5a44e81a3c9df3fadb2a5dd4296bc97a1d427d": {
+      "sent_at": 1798889123.5431473,
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
+    },
+    "00b2efe45a9000eaa6c380325355fd85b03ffe53246a1f3e5968a67952ccefc8": {
+      "sent_at": 1798889123.5431497,
+      "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds"
     }
   },
   "telegram_offset": 285742579
